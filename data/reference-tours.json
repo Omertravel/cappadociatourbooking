@@ -1,0 +1,1832 @@
+[
+  {
+    "id": "ref-cappadocia-red-tour",
+    "slug": "cappadocia-red-tour",
+    "title": {
+      "tr": "Kapadokya Kırmızı Tur: Göreme, Paşabağ ve Avanos",
+      "en": "Cappadocia Red Route: Göreme, Paşabağ & Avanos",
+      "ru": "Красный маршрут Каппадокии: Гёреме, Пашабаг, Аванос"
+    },
+    "summary": {
+      "tr": "Göreme, Paşabağ, Avanos çevresinde yaklaşık 6 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 6 hours around Göreme, Paşabağ, Avanos. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 6 ч.: Göreme, Paşabağ, Avanos. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 6,
+    "destination": "Cappadocia",
+    "route": [
+      "Göreme",
+      "Devrent",
+      "Paşabağ",
+      "Avanos"
+    ],
+    "highlights": {
+      "tr": [
+        "Göreme",
+        "Paşabağ",
+        "Avanos"
+      ],
+      "en": [
+        "Göreme",
+        "Paşabağ",
+        "Avanos"
+      ],
+      "ru": [
+        "Göreme",
+        "Paşabağ",
+        "Avanos"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "day_tour",
+    "featured": true,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/tours/cappadocia",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-cappadocia-green-tour",
+    "slug": "cappadocia-green-tour",
+    "title": {
+      "tr": "Kapadokya Yeşil Tur: Derinkuyu ve Ihlara",
+      "en": "Cappadocia Green Route: Derinkuyu & Ihlara",
+      "ru": "Зелёный маршрут Каппадокии: Деринкую, Ихлара"
+    },
+    "summary": {
+      "tr": "Derinkuyu, Ihlara Vadisi, Selime çevresinde yaklaşık 7 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 7 hours around Derinkuyu, Ihlara Vadisi, Selime. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 7 ч.: Derinkuyu, Ihlara Vadisi, Selime. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 7,
+    "destination": "Cappadocia",
+    "route": [
+      "Derinkuyu",
+      "Ihlara",
+      "Selime"
+    ],
+    "highlights": {
+      "tr": [
+        "Derinkuyu",
+        "Ihlara Vadisi",
+        "Selime"
+      ],
+      "en": [
+        "Derinkuyu",
+        "Ihlara Vadisi",
+        "Selime"
+      ],
+      "ru": [
+        "Derinkuyu",
+        "Ihlara Vadisi",
+        "Selime"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "day_tour",
+    "featured": true,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/tours/cappadocia",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-cappadocia-sunset-atv",
+    "slug": "cappadocia-sunset-atv",
+    "title": {
+      "tr": "Kapadokya Gün Batımı ATV Turu",
+      "en": "Cappadocia Sunset ATV Ride",
+      "ru": "Квадроциклы на закате в Каппадокии"
+    },
+    "summary": {
+      "tr": "Kızıl Vadi, Güllüdere, ATV çevresinde yaklaşık 1 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 1 hours around Kızıl Vadi, Güllüdere, ATV. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 1 ч.: Kızıl Vadi, Güllüdere, ATV. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 1,
+    "destination": "Cappadocia",
+    "route": [
+      "Red Valley",
+      "Rose Valley"
+    ],
+    "highlights": {
+      "tr": [
+        "Kızıl Vadi",
+        "Güllüdere",
+        "ATV"
+      ],
+      "en": [
+        "Kızıl Vadi",
+        "Güllüdere",
+        "ATV"
+      ],
+      "ru": [
+        "Kızıl Vadi",
+        "Güllüdere",
+        "ATV"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "activity",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/tour/cappadocia-sunset-atv-quad-safari-red-rose-valley",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-cappadocia-horseback",
+    "slug": "cappadocia-horseback",
+    "title": {
+      "tr": "Kapadokya Atlı Vadi Gezisi",
+      "en": "Cappadocia Horse Riding Experience",
+      "ru": "Конная прогулка по долинам Каппадокии"
+    },
+    "summary": {
+      "tr": "Vadiler, At binme, Gün doğumu veya gün batımı çevresinde yaklaşık 1 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 1 hours around Vadiler, At binme, Gün doğumu veya gün batımı. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 1 ч.: Vadiler, At binme, Gün doğumu veya gün batımı. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 1,
+    "destination": "Cappadocia",
+    "route": [
+      "Cappadocia valleys"
+    ],
+    "highlights": {
+      "tr": [
+        "Vadiler",
+        "At binme",
+        "Gün doğumu veya gün batımı"
+      ],
+      "en": [
+        "Vadiler",
+        "At binme",
+        "Gün doğumu veya gün batımı"
+      ],
+      "ru": [
+        "Vadiler",
+        "At binme",
+        "Gün doğumu veya gün batımı"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "activity",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/tours/cappadocia",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-cappadocia-camel-safari",
+    "slug": "cappadocia-camel-safari",
+    "title": {
+      "tr": "Kapadokya Deve Safarisi",
+      "en": "Cappadocia Camel Safari",
+      "ru": "Прогулка на верблюдах в Каппадокии"
+    },
+    "summary": {
+      "tr": "Vadiler, Peri bacaları, Deve gezisi çevresinde yaklaşık 1 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 1 hours around Vadiler, Peri bacaları, Deve gezisi. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 1 ч.: Vadiler, Peri bacaları, Deve gezisi. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 1,
+    "destination": "Cappadocia",
+    "route": [
+      "Cappadocia valleys"
+    ],
+    "highlights": {
+      "tr": [
+        "Vadiler",
+        "Peri bacaları",
+        "Deve gezisi"
+      ],
+      "en": [
+        "Vadiler",
+        "Peri bacaları",
+        "Deve gezisi"
+      ],
+      "ru": [
+        "Vadiler",
+        "Peri bacaları",
+        "Deve gezisi"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "activity",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/tours/cappadocia",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-cappadocia-dervish",
+    "slug": "cappadocia-dervish",
+    "title": {
+      "tr": "Kapadokya Semazen Gösterisi",
+      "en": "Cappadocia Whirling Dervish Ceremony",
+      "ru": "Церемония кружащихся дервишей"
+    },
+    "summary": {
+      "tr": "Sema töreni, Kültürel deneyim, Kapadokya çevresinde yaklaşık 3 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 3 hours around Sema töreni, Kültürel deneyim, Kapadokya. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 3 ч.: Sema töreni, Kültürel deneyim, Kapadokya. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 3,
+    "destination": "Cappadocia",
+    "route": [
+      "Cappadocia"
+    ],
+    "highlights": {
+      "tr": [
+        "Sema töreni",
+        "Kültürel deneyim",
+        "Kapadokya"
+      ],
+      "en": [
+        "Sema töreni",
+        "Kültürel deneyim",
+        "Kapadokya"
+      ],
+      "ru": [
+        "Sema töreni",
+        "Kültürel deneyim",
+        "Kapadokya"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "activity",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/tours/cappadocia",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-cappadocia-turkish-night",
+    "slug": "cappadocia-turkish-night",
+    "title": {
+      "tr": "Kapadokya Türk Gecesi",
+      "en": "Cappadocia Turkish Night Experience",
+      "ru": "Турецкий вечер в Каппадокии"
+    },
+    "summary": {
+      "tr": "Türk gecesi, Yerel danslar, Akşam eğlencesi çevresinde yaklaşık 6 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 6 hours around Türk gecesi, Yerel danslar, Akşam eğlencesi. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 6 ч.: Türk gecesi, Yerel danslar, Akşam eğlencesi. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 6,
+    "destination": "Cappadocia",
+    "route": [
+      "Cappadocia"
+    ],
+    "highlights": {
+      "tr": [
+        "Türk gecesi",
+        "Yerel danslar",
+        "Akşam eğlencesi"
+      ],
+      "en": [
+        "Türk gecesi",
+        "Yerel danslar",
+        "Akşam eğlencesi"
+      ],
+      "ru": [
+        "Türk gecesi",
+        "Yerel danslar",
+        "Akşam eğlencesi"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "activity",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/tours/cappadocia",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-cappadocia-balloon-viewing",
+    "slug": "cappadocia-balloon-viewing",
+    "title": {
+      "tr": "Kapadokya Gün Doğumunda Balon İzleme",
+      "en": "Sunrise Balloon Watching in Cappadocia",
+      "ru": "Наблюдение за шарами на рассвете"
+    },
+    "summary": {
+      "tr": "Gün doğumu, Balon manzarası, Panorama noktaları çevresinde yaklaşık 3 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 3 hours around Gün doğumu, Balon manzarası, Panorama noktaları. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 3 ч.: Gün doğumu, Balon manzarası, Panorama noktaları. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 3,
+    "destination": "Cappadocia",
+    "route": [
+      "Göreme",
+      "Cappadocia"
+    ],
+    "highlights": {
+      "tr": [
+        "Gün doğumu",
+        "Balon manzarası",
+        "Panorama noktaları"
+      ],
+      "en": [
+        "Gün doğumu",
+        "Balon manzarası",
+        "Panorama noktaları"
+      ],
+      "ru": [
+        "Gün doğumu",
+        "Balon manzarası",
+        "Panorama noktaları"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "activity",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/tours/cappadocia",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-cappadocia-balloon-standard",
+    "slug": "cappadocia-balloon-standard",
+    "title": {
+      "tr": "Kapadokya Standart Balon Uçuşu",
+      "en": "Cappadocia Standard Sunrise Balloon Flight",
+      "ru": "Стандартный полёт на шаре в Каппадокии"
+    },
+    "summary": {
+      "tr": "Balon uçuşu, Gün doğumu, Vadiler çevresinde yaklaşık 1 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 1 hours around Balon uçuşu, Gün doğumu, Vadiler. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 1 ч.: Balon uçuşu, Gün doğumu, Vadiler. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 1,
+    "destination": "Cappadocia",
+    "route": [
+      "Göreme",
+      "Cappadocia"
+    ],
+    "highlights": {
+      "tr": [
+        "Balon uçuşu",
+        "Gün doğumu",
+        "Vadiler"
+      ],
+      "en": [
+        "Balon uçuşu",
+        "Gün doğumu",
+        "Vadiler"
+      ],
+      "ru": [
+        "Balon uçuşu",
+        "Gün doğumu",
+        "Vadiler"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "activity",
+    "featured": true,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-cappadocia-balloon-comfort",
+    "slug": "cappadocia-balloon-comfort",
+    "title": {
+      "tr": "Kapadokya Konfor Balon Uçuşu",
+      "en": "Cappadocia Comfortable Balloon Flight",
+      "ru": "Комфортный полёт на шаре"
+    },
+    "summary": {
+      "tr": "Balon uçuşu, Konfor kategorisi, Vadiler çevresinde yaklaşık 1 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 1 hours around Balon uçuşu, Konfor kategorisi, Vadiler. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 1 ч.: Balon uçuşu, Konfor kategorisi, Vadiler. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 1,
+    "destination": "Cappadocia",
+    "route": [
+      "Göreme",
+      "Cappadocia"
+    ],
+    "highlights": {
+      "tr": [
+        "Balon uçuşu",
+        "Konfor kategorisi",
+        "Vadiler"
+      ],
+      "en": [
+        "Balon uçuşu",
+        "Konfor kategorisi",
+        "Vadiler"
+      ],
+      "ru": [
+        "Balon uçuşu",
+        "Konfor kategorisi",
+        "Vadiler"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "activity",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-cappadocia-balloon-premium",
+    "slug": "cappadocia-balloon-premium",
+    "title": {
+      "tr": "Kapadokya Premium Balon Uçuşu",
+      "en": "Cappadocia Premium Balloon Flight",
+      "ru": "Премиальный полёт на шаре"
+    },
+    "summary": {
+      "tr": "Balon uçuşu, Premium kategori, Gün doğumu çevresinde yaklaşık 1 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 1 hours around Balon uçuşu, Premium kategori, Gün doğumu. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 1 ч.: Balon uçuşu, Premium kategori, Gün doğumu. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 1,
+    "destination": "Cappadocia",
+    "route": [
+      "Göreme",
+      "Cappadocia"
+    ],
+    "highlights": {
+      "tr": [
+        "Balon uçuşu",
+        "Premium kategori",
+        "Gün doğumu"
+      ],
+      "en": [
+        "Balon uçuşu",
+        "Premium kategori",
+        "Gün doğumu"
+      ],
+      "ru": [
+        "Balon uçuşu",
+        "Premium kategori",
+        "Gün doğumu"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "activity",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-cappadocia-balloon-photo",
+    "slug": "cappadocia-balloon-photo",
+    "title": {
+      "tr": "Kapadokya Balon Manzaralı Fotoğraf Çekimi",
+      "en": "Cappadocia Balloon Viewpoint Photography",
+      "ru": "Фотосессия на фоне воздушных шаров"
+    },
+    "summary": {
+      "tr": "Fotoğraf çekimi, Balon manzarası, Gün doğumu çevresinde yaklaşık 3 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 3 hours around Fotoğraf çekimi, Balon manzarası, Gün doğumu. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 3 ч.: Fotoğraf çekimi, Balon manzarası, Gün doğumu. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 3,
+    "destination": "Cappadocia",
+    "route": [
+      "Göreme",
+      "Cappadocia"
+    ],
+    "highlights": {
+      "tr": [
+        "Fotoğraf çekimi",
+        "Balon manzarası",
+        "Gün doğumu"
+      ],
+      "en": [
+        "Fotoğraf çekimi",
+        "Balon manzarası",
+        "Gün doğumu"
+      ],
+      "ru": [
+        "Fotoğraf çekimi",
+        "Balon manzarası",
+        "Gün doğumu"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "activity",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-cappadocia-3-day-flights",
+    "slug": "cappadocia-3-day-flights",
+    "title": {
+      "tr": "İstanbul Çıkışlı 3 Gün Kapadokya",
+      "en": "Three Days in Cappadocia from Istanbul",
+      "ru": "Трёхдневный тур по Каппадокии из Стамбула"
+    },
+    "summary": {
+      "tr": "Göreme, Vadiler, İstanbul çıkışlı uçuş çevresinde planlanabilecek 3 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 3-day route built around Göreme, Vadiler, İstanbul çıkışlı uçuş. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 3 дн. по направлениям: Göreme, Vadiler, İstanbul çıkışlı uçuş. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 3,
+    "durationHours": null,
+    "destination": "Cappadocia",
+    "route": [
+      "Istanbul",
+      "Cappadocia",
+      "Istanbul"
+    ],
+    "highlights": {
+      "tr": [
+        "Göreme",
+        "Vadiler",
+        "İstanbul çıkışlı uçuş"
+      ],
+      "en": [
+        "Göreme",
+        "Vadiler",
+        "İstanbul çıkışlı uçuş"
+      ],
+      "ru": [
+        "Göreme",
+        "Vadiler",
+        "İstanbul çıkışlı uçuş"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "package",
+    "featured": true,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-cappadocia-eight-day-adventure",
+    "slug": "cappadocia-eight-day-adventure",
+    "title": {
+      "tr": "8 Gün Kapadokya Deneyimi",
+      "en": "Eight-Day Cappadocia Adventure",
+      "ru": "Восемь дней приключений в Каппадокии"
+    },
+    "summary": {
+      "tr": "Mağara otelleri, Vadiler, Aktiviteler çevresinde planlanabilecek 8 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 8-day route built around Mağara otelleri, Vadiler, Aktiviteler. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 8 дн. по направлениям: Mağara otelleri, Vadiler, Aktiviteler. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 8,
+    "durationHours": null,
+    "destination": "Cappadocia",
+    "route": [
+      "Cappadocia"
+    ],
+    "highlights": {
+      "tr": [
+        "Mağara otelleri",
+        "Vadiler",
+        "Aktiviteler"
+      ],
+      "en": [
+        "Mağara otelleri",
+        "Vadiler",
+        "Aktiviteler"
+      ],
+      "ru": [
+        "Mağara otelleri",
+        "Vadiler",
+        "Aktiviteler"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "package",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-istanbul-cappadocia-5-days",
+    "slug": "istanbul-cappadocia-5-days",
+    "title": {
+      "tr": "5 Gün İstanbul ve Kapadokya",
+      "en": "Istanbul & Cappadocia in Five Days",
+      "ru": "Стамбул и Каппадокия за 5 дней"
+    },
+    "summary": {
+      "tr": "İstanbul tarihi yarımada, Kapadokya vadileri, Boğaz çevresinde planlanabilecek 5 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 5-day route built around İstanbul tarihi yarımada, Kapadokya vadileri, Boğaz. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 5 дн. по направлениям: İstanbul tarihi yarımada, Kapadokya vadileri, Boğaz. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 5,
+    "durationHours": null,
+    "destination": "Istanbul & Cappadocia",
+    "route": [
+      "Istanbul",
+      "Cappadocia"
+    ],
+    "highlights": {
+      "tr": [
+        "İstanbul tarihi yarımada",
+        "Kapadokya vadileri",
+        "Boğaz"
+      ],
+      "en": [
+        "İstanbul tarihi yarımada",
+        "Kapadokya vadileri",
+        "Boğaz"
+      ],
+      "ru": [
+        "İstanbul tarihi yarımada",
+        "Kapadokya vadileri",
+        "Boğaz"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "package",
+    "featured": true,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-istanbul-cappadocia-6-days",
+    "slug": "istanbul-cappadocia-6-days",
+    "title": {
+      "tr": "6 Gün İstanbul ve Kapadokya",
+      "en": "Istanbul & Cappadocia in Six Days",
+      "ru": "Стамбул и Каппадокия за 6 дней"
+    },
+    "summary": {
+      "tr": "İstanbul, Kapadokya, Bölgesel geziler çevresinde planlanabilecek 6 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 6-day route built around İstanbul, Kapadokya, Bölgesel geziler. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 6 дн. по направлениям: İstanbul, Kapadokya, Bölgesel geziler. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 6,
+    "durationHours": null,
+    "destination": "Istanbul & Cappadocia",
+    "route": [
+      "Istanbul",
+      "Cappadocia"
+    ],
+    "highlights": {
+      "tr": [
+        "İstanbul",
+        "Kapadokya",
+        "Bölgesel geziler"
+      ],
+      "en": [
+        "İstanbul",
+        "Kapadokya",
+        "Bölgesel geziler"
+      ],
+      "ru": [
+        "İstanbul",
+        "Kapadokya",
+        "Bölgesel geziler"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "package",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-istanbul-cappadocia-10-days",
+    "slug": "istanbul-cappadocia-10-days",
+    "title": {
+      "tr": "10 Gün İstanbul ve Kapadokya",
+      "en": "Istanbul & Cappadocia in Ten Days",
+      "ru": "Стамбул и Каппадокия за 10 дней"
+    },
+    "summary": {
+      "tr": "İstanbul, Kapadokya, Kültür turu çevresinde planlanabilecek 10 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 10-day route built around İstanbul, Kapadokya, Kültür turu. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 10 дн. по направлениям: İstanbul, Kapadokya, Kültür turu. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 10,
+    "durationHours": null,
+    "destination": "Istanbul & Cappadocia",
+    "route": [
+      "Istanbul",
+      "Cappadocia"
+    ],
+    "highlights": {
+      "tr": [
+        "İstanbul",
+        "Kapadokya",
+        "Kültür turu"
+      ],
+      "en": [
+        "İstanbul",
+        "Kapadokya",
+        "Kültür turu"
+      ],
+      "ru": [
+        "İstanbul",
+        "Kapadokya",
+        "Kültür turu"
+      ]
+    },
+    "image": "/assets/cappadocia.svg",
+    "category": "package",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-turkey-highlights-8-days",
+    "slug": "turkey-highlights-8-days",
+    "title": {
+      "tr": "8 Günlük Klasik Türkiye Rotası",
+      "en": "Eight-Day Classic Turkey Highlights",
+      "ru": "Классическая Турция за 8 дней"
+    },
+    "summary": {
+      "tr": "İstanbul, Kapadokya, Efes ve Pamukkale çevresinde planlanabilecek 8 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 8-day route built around İstanbul, Kapadokya, Efes ve Pamukkale. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 8 дн. по направлениям: İstanbul, Kapadokya, Efes ve Pamukkale. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 8,
+    "durationHours": null,
+    "destination": "Türkiye Highlights",
+    "route": [
+      "Istanbul",
+      "Cappadocia",
+      "Ephesus",
+      "Pamukkale"
+    ],
+    "highlights": {
+      "tr": [
+        "İstanbul",
+        "Kapadokya",
+        "Efes ve Pamukkale"
+      ],
+      "en": [
+        "İstanbul",
+        "Kapadokya",
+        "Efes ve Pamukkale"
+      ],
+      "ru": [
+        "İstanbul",
+        "Kapadokya",
+        "Efes ve Pamukkale"
+      ]
+    },
+    "image": "/assets/turkey.svg",
+    "category": "package",
+    "featured": true,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-turkey-highlights-10-days",
+    "slug": "turkey-highlights-10-days",
+    "title": {
+      "tr": "10 Günlük Türkiye Kültür Turu",
+      "en": "Ten-Day Classic Turkey Circuit",
+      "ru": "Культурный тур по Турции на 10 дней"
+    },
+    "summary": {
+      "tr": "İstanbul, Kapadokya, Efes ve Pamukkale çevresinde planlanabilecek 10 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 10-day route built around İstanbul, Kapadokya, Efes ve Pamukkale. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 10 дн. по направлениям: İstanbul, Kapadokya, Efes ve Pamukkale. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 10,
+    "durationHours": null,
+    "destination": "Türkiye Highlights",
+    "route": [
+      "Istanbul",
+      "Cappadocia",
+      "Ephesus",
+      "Pamukkale"
+    ],
+    "highlights": {
+      "tr": [
+        "İstanbul",
+        "Kapadokya",
+        "Efes ve Pamukkale"
+      ],
+      "en": [
+        "İstanbul",
+        "Kapadokya",
+        "Efes ve Pamukkale"
+      ],
+      "ru": [
+        "İstanbul",
+        "Kapadokya",
+        "Efes ve Pamukkale"
+      ]
+    },
+    "image": "/assets/turkey.svg",
+    "category": "package",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-turkey-antalya-15-days",
+    "slug": "turkey-antalya-15-days",
+    "title": {
+      "tr": "15 Gün Türkiye ve Antalya Rotası",
+      "en": "Fifteen-Day Turkey & Antalya Route",
+      "ru": "Турция и Анталья за 15 дней"
+    },
+    "summary": {
+      "tr": "İstanbul, Kapadokya, Antalya kıyıları çevresinde planlanabilecek 15 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 15-day route built around İstanbul, Kapadokya, Antalya kıyıları. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 15 дн. по направлениям: İstanbul, Kapadokya, Antalya kıyıları. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 15,
+    "durationHours": null,
+    "destination": "Türkiye Highlights",
+    "route": [
+      "Istanbul",
+      "Cappadocia",
+      "Ephesus",
+      "Pamukkale",
+      "Antalya"
+    ],
+    "highlights": {
+      "tr": [
+        "İstanbul",
+        "Kapadokya",
+        "Antalya kıyıları"
+      ],
+      "en": [
+        "İstanbul",
+        "Kapadokya",
+        "Antalya kıyıları"
+      ],
+      "ru": [
+        "İstanbul",
+        "Kapadokya",
+        "Antalya kıyıları"
+      ]
+    },
+    "image": "/assets/turkey.svg",
+    "category": "package",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-istanbul-antalya-8-days",
+    "slug": "istanbul-antalya-8-days",
+    "title": {
+      "tr": "8 Gün İstanbul ve Antalya",
+      "en": "Eight Days in Istanbul & Antalya",
+      "ru": "Стамбул и Анталья за 8 дней"
+    },
+    "summary": {
+      "tr": "İstanbul, Antalya Kaleiçi, Akdeniz kıyıları çevresinde planlanabilecek 8 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 8-day route built around İstanbul, Antalya Kaleiçi, Akdeniz kıyıları. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 8 дн. по направлениям: İstanbul, Antalya Kaleiçi, Akdeniz kıyıları. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 8,
+    "durationHours": null,
+    "destination": "Istanbul & Antalya",
+    "route": [
+      "Istanbul",
+      "Antalya"
+    ],
+    "highlights": {
+      "tr": [
+        "İstanbul",
+        "Antalya Kaleiçi",
+        "Akdeniz kıyıları"
+      ],
+      "en": [
+        "İstanbul",
+        "Antalya Kaleiçi",
+        "Akdeniz kıyıları"
+      ],
+      "ru": [
+        "İstanbul",
+        "Antalya Kaleiçi",
+        "Akdeniz kıyıları"
+      ]
+    },
+    "image": "/assets/turkey.svg",
+    "category": "package",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-istanbul-city-break-3-days",
+    "slug": "istanbul-city-break-3-days",
+    "title": {
+      "tr": "3 Günlük İstanbul Şehir Gezisi",
+      "en": "Istanbul Three-Day City Break",
+      "ru": "Три дня в Стамбуле"
+    },
+    "summary": {
+      "tr": "Tarihi yarımada, İstanbul, Şehir turu çevresinde planlanabilecek 3 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 3-day route built around Tarihi yarımada, İstanbul, Şehir turu. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 3 дн. по направлениям: Tarihi yarımada, İstanbul, Şehir turu. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 3,
+    "durationHours": null,
+    "destination": "Istanbul",
+    "route": [
+      "Istanbul"
+    ],
+    "highlights": {
+      "tr": [
+        "Tarihi yarımada",
+        "İstanbul",
+        "Şehir turu"
+      ],
+      "en": [
+        "Tarihi yarımada",
+        "İstanbul",
+        "Şehir turu"
+      ],
+      "ru": [
+        "Tarihi yarımada",
+        "İstanbul",
+        "Şehir turu"
+      ]
+    },
+    "image": "/assets/turkey.svg",
+    "category": "package",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-bosphorus-dinner-cruise",
+    "slug": "bosphorus-dinner-cruise",
+    "title": {
+      "tr": "Boğazda Akşam Yemeği ve Tekne Gezisi",
+      "en": "Bosphorus Evening Dinner Cruise",
+      "ru": "Вечерний круиз с ужином по Босфору"
+    },
+    "summary": {
+      "tr": "Boğaz, Akşam yemeği, Tekne çevresinde yaklaşık 4 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 4 hours around Boğaz, Akşam yemeği, Tekne. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 4 ч.: Boğaz, Akşam yemeği, Tekne. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 4,
+    "destination": "Istanbul",
+    "route": [
+      "Istanbul",
+      "Bosphorus"
+    ],
+    "highlights": {
+      "tr": [
+        "Boğaz",
+        "Akşam yemeği",
+        "Tekne"
+      ],
+      "en": [
+        "Boğaz",
+        "Akşam yemeği",
+        "Tekne"
+      ],
+      "ru": [
+        "Boğaz",
+        "Akşam yemeği",
+        "Tekne"
+      ]
+    },
+    "image": "/assets/turkey.svg",
+    "category": "activity",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/tour/bosphorus-dinner-cruise",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-bosphorus-morning-cruise",
+    "slug": "bosphorus-morning-cruise",
+    "title": {
+      "tr": "İstanbul Sabah Boğaz Turu",
+      "en": "Istanbul Morning Bosphorus Cruise",
+      "ru": "Утренний круиз по Босфору"
+    },
+    "summary": {
+      "tr": "Boğaz, Tekne turu, İstanbul çevresinde yaklaşık 4 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 4 hours around Boğaz, Tekne turu, İstanbul. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 4 ч.: Boğaz, Tekne turu, İstanbul. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 4,
+    "destination": "Istanbul",
+    "route": [
+      "Istanbul",
+      "Bosphorus"
+    ],
+    "highlights": {
+      "tr": [
+        "Boğaz",
+        "Tekne turu",
+        "İstanbul"
+      ],
+      "en": [
+        "Boğaz",
+        "Tekne turu",
+        "İstanbul"
+      ],
+      "ru": [
+        "Boğaz",
+        "Tekne turu",
+        "İstanbul"
+      ]
+    },
+    "image": "/assets/turkey.svg",
+    "category": "day_tour",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/tour/bosphorus-boat-cruise-tour",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-ephesus-izmir-airport-day",
+    "slug": "ephesus-izmir-airport-day",
+    "title": {
+      "tr": "İzmir Havalimanı Çıkışlı Efes Turu",
+      "en": "Ephesus Day Tour from Izmir Airport",
+      "ru": "Экскурсия в Эфес из аэропорта Измира"
+    },
+    "summary": {
+      "tr": "Efes Antik Kenti, Meryem Ana Evi, Artemis Tapınağı çevresinde yaklaşık 13 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 13 hours around Efes Antik Kenti, Meryem Ana Evi, Artemis Tapınağı. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 13 ч.: Efes Antik Kenti, Meryem Ana Evi, Artemis Tapınağı. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 13,
+    "destination": "Ephesus",
+    "route": [
+      "Izmir",
+      "Ephesus"
+    ],
+    "highlights": {
+      "tr": [
+        "Efes Antik Kenti",
+        "Meryem Ana Evi",
+        "Artemis Tapınağı"
+      ],
+      "en": [
+        "Efes Antik Kenti",
+        "Meryem Ana Evi",
+        "Artemis Tapınağı"
+      ],
+      "ru": [
+        "Efes Antik Kenti",
+        "Meryem Ana Evi",
+        "Artemis Tapınağı"
+      ]
+    },
+    "image": "/assets/ephesus.svg",
+    "category": "day_tour",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-ephesus-izmir-day",
+    "slug": "ephesus-izmir-day",
+    "title": {
+      "tr": "İzmir Çıkışlı Efes Günübirlik Turu",
+      "en": "Ephesus Day Tour from Izmir",
+      "ru": "Однодневный тур в Эфес из Измира"
+    },
+    "summary": {
+      "tr": "Efes Antik Kenti, Meryem Ana Evi, Artemis Tapınağı çevresinde yaklaşık 10 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 10 hours around Efes Antik Kenti, Meryem Ana Evi, Artemis Tapınağı. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 10 ч.: Efes Antik Kenti, Meryem Ana Evi, Artemis Tapınağı. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 10,
+    "destination": "Ephesus",
+    "route": [
+      "Izmir",
+      "Ephesus"
+    ],
+    "highlights": {
+      "tr": [
+        "Efes Antik Kenti",
+        "Meryem Ana Evi",
+        "Artemis Tapınağı"
+      ],
+      "en": [
+        "Efes Antik Kenti",
+        "Meryem Ana Evi",
+        "Artemis Tapınağı"
+      ],
+      "ru": [
+        "Efes Antik Kenti",
+        "Meryem Ana Evi",
+        "Artemis Tapınağı"
+      ]
+    },
+    "image": "/assets/ephesus.svg",
+    "category": "day_tour",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-ephesus-kusadasi-day",
+    "slug": "ephesus-kusadasi-day",
+    "title": {
+      "tr": "Kuşadası Çıkışlı Efes Turu",
+      "en": "Ephesus Day Tour from Kusadasi",
+      "ru": "Эфес из Кушадасы"
+    },
+    "summary": {
+      "tr": "Efes, Meryem Ana Evi, Artemis Tapınağı çevresinde yaklaşık 8 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 8 hours around Efes, Meryem Ana Evi, Artemis Tapınağı. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 8 ч.: Efes, Meryem Ana Evi, Artemis Tapınağı. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 8,
+    "destination": "Ephesus",
+    "route": [
+      "Kusadasi",
+      "Ephesus"
+    ],
+    "highlights": {
+      "tr": [
+        "Efes",
+        "Meryem Ana Evi",
+        "Artemis Tapınağı"
+      ],
+      "en": [
+        "Efes",
+        "Meryem Ana Evi",
+        "Artemis Tapınağı"
+      ],
+      "ru": [
+        "Efes",
+        "Meryem Ana Evi",
+        "Artemis Tapınağı"
+      ]
+    },
+    "image": "/assets/ephesus.svg",
+    "category": "day_tour",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-ephesus-private",
+    "slug": "ephesus-private",
+    "title": {
+      "tr": "Özel Rehberli Efes Turu",
+      "en": "Private Ephesus Experience",
+      "ru": "Индивидуальная экскурсия в Эфес"
+    },
+    "summary": {
+      "tr": "Efes, Celsus Kütüphanesi, Meryem Ana Evi çevresinde yaklaşık 7 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 7 hours around Efes, Celsus Kütüphanesi, Meryem Ana Evi. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 7 ч.: Efes, Celsus Kütüphanesi, Meryem Ana Evi. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 7,
+    "destination": "Ephesus",
+    "route": [
+      "Kusadasi",
+      "Ephesus"
+    ],
+    "highlights": {
+      "tr": [
+        "Efes",
+        "Celsus Kütüphanesi",
+        "Meryem Ana Evi"
+      ],
+      "en": [
+        "Efes",
+        "Celsus Kütüphanesi",
+        "Meryem Ana Evi"
+      ],
+      "ru": [
+        "Efes",
+        "Celsus Kütüphanesi",
+        "Meryem Ana Evi"
+      ]
+    },
+    "image": "/assets/ephesus.svg",
+    "category": "day_tour",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-ephesus-sirince-port",
+    "slug": "ephesus-sirince-port",
+    "title": {
+      "tr": "Efes ve Şirince Özel Liman Turu",
+      "en": "Ephesus & Sirince Private Shore Day",
+      "ru": "Эфес и Шириндже: экскурсия из порта"
+    },
+    "summary": {
+      "tr": "Efes, Şirince, Kuşadası çevresinde yaklaşık 9 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 9 hours around Efes, Şirince, Kuşadası. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 9 ч.: Efes, Şirince, Kuşadası. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 9,
+    "destination": "Ephesus",
+    "route": [
+      "Kusadasi",
+      "Ephesus",
+      "Sirince"
+    ],
+    "highlights": {
+      "tr": [
+        "Efes",
+        "Şirince",
+        "Kuşadası"
+      ],
+      "en": [
+        "Efes",
+        "Şirince",
+        "Kuşadası"
+      ],
+      "ru": [
+        "Efes",
+        "Şirince",
+        "Kuşadası"
+      ]
+    },
+    "image": "/assets/ephesus.svg",
+    "category": "day_tour",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-pamukkale-private-kusadasi",
+    "slug": "pamukkale-private-kusadasi",
+    "title": {
+      "tr": "Kuşadası Çıkışlı Özel Pamukkale Turu",
+      "en": "Private Pamukkale & Hierapolis from Kusadasi",
+      "ru": "Индивидуальная экскурсия в Памуккале из Кушадасы"
+    },
+    "summary": {
+      "tr": "Pamukkale, Hierapolis, Travertenler çevresinde yaklaşık 11 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 11 hours around Pamukkale, Hierapolis, Travertenler. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 11 ч.: Pamukkale, Hierapolis, Travertenler. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 11,
+    "destination": "Pamukkale",
+    "route": [
+      "Kusadasi",
+      "Pamukkale"
+    ],
+    "highlights": {
+      "tr": [
+        "Pamukkale",
+        "Hierapolis",
+        "Travertenler"
+      ],
+      "en": [
+        "Pamukkale",
+        "Hierapolis",
+        "Travertenler"
+      ],
+      "ru": [
+        "Pamukkale",
+        "Hierapolis",
+        "Travertenler"
+      ]
+    },
+    "image": "/assets/pamukkale.svg",
+    "category": "day_tour",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-pamukkale-ephesus-2-days",
+    "slug": "pamukkale-ephesus-2-days",
+    "title": {
+      "tr": "2 Gün Pamukkale ve Efes Rotası",
+      "en": "Two Days: Pamukkale then Ephesus",
+      "ru": "Два дня: Памуккале и Эфес"
+    },
+    "summary": {
+      "tr": "Pamukkale, Efes, İstanbul çıkışlı rota çevresinde planlanabilecek 2 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 2-day route built around Pamukkale, Efes, İstanbul çıkışlı rota. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 2 дн. по направлениям: Pamukkale, Efes, İstanbul çıkışlı rota. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 2,
+    "durationHours": null,
+    "destination": "Pamukkale & Ephesus",
+    "route": [
+      "Istanbul",
+      "Pamukkale",
+      "Ephesus",
+      "Istanbul"
+    ],
+    "highlights": {
+      "tr": [
+        "Pamukkale",
+        "Efes",
+        "İstanbul çıkışlı rota"
+      ],
+      "en": [
+        "Pamukkale",
+        "Efes",
+        "İstanbul çıkışlı rota"
+      ],
+      "ru": [
+        "Pamukkale",
+        "Efes",
+        "İstanbul çıkışlı rota"
+      ]
+    },
+    "image": "/assets/ephesus.svg",
+    "category": "package",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-istanbul-ephesus-pamukkale-6-days",
+    "slug": "istanbul-ephesus-pamukkale-6-days",
+    "title": {
+      "tr": "6 Gün İstanbul, Efes ve Pamukkale",
+      "en": "Six Days: Istanbul, Ephesus & Pamukkale",
+      "ru": "6 дней: Стамбул, Эфес и Памуккале"
+    },
+    "summary": {
+      "tr": "İstanbul, Efes, Pamukkale çevresinde planlanabilecek 6 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 6-day route built around İstanbul, Efes, Pamukkale. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 6 дн. по направлениям: İstanbul, Efes, Pamukkale. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 6,
+    "durationHours": null,
+    "destination": "Türkiye Highlights",
+    "route": [
+      "Istanbul",
+      "Ephesus",
+      "Pamukkale"
+    ],
+    "highlights": {
+      "tr": [
+        "İstanbul",
+        "Efes",
+        "Pamukkale"
+      ],
+      "en": [
+        "İstanbul",
+        "Efes",
+        "Pamukkale"
+      ],
+      "ru": [
+        "İstanbul",
+        "Efes",
+        "Pamukkale"
+      ]
+    },
+    "image": "/assets/turkey.svg",
+    "category": "package",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-istanbul-cappadocia-antalya-7-days",
+    "slug": "istanbul-cappadocia-antalya-7-days",
+    "title": {
+      "tr": "7 Gün İstanbul, Kapadokya ve Antalya",
+      "en": "Seven Days: Istanbul, Cappadocia & Antalya",
+      "ru": "7 дней: Стамбул, Каппадокия и Анталья"
+    },
+    "summary": {
+      "tr": "İstanbul, Kapadokya, Antalya çevresinde planlanabilecek 7 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 7-day route built around İstanbul, Kapadokya, Antalya. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 7 дн. по направлениям: İstanbul, Kapadokya, Antalya. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 7,
+    "durationHours": null,
+    "destination": "Türkiye Highlights",
+    "route": [
+      "Istanbul",
+      "Cappadocia",
+      "Antalya"
+    ],
+    "highlights": {
+      "tr": [
+        "İstanbul",
+        "Kapadokya",
+        "Antalya"
+      ],
+      "en": [
+        "İstanbul",
+        "Kapadokya",
+        "Antalya"
+      ],
+      "ru": [
+        "İstanbul",
+        "Kapadokya",
+        "Antalya"
+      ]
+    },
+    "image": "/assets/turkey.svg",
+    "category": "package",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-turkey-coast-6-days",
+    "slug": "turkey-coast-6-days",
+    "title": {
+      "tr": "6 Gün Ege ve Akdeniz Kıyıları",
+      "en": "Six-Day Turkish Coast Route",
+      "ru": "6 дней по турецкому побережью"
+    },
+    "summary": {
+      "tr": "Bodrum, Fethiye, Antalya çevresinde planlanabilecek 6 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 6-day route built around Bodrum, Fethiye, Antalya. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 6 дн. по направлениям: Bodrum, Fethiye, Antalya. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 6,
+    "durationHours": null,
+    "destination": "Turkish Coast",
+    "route": [
+      "Istanbul",
+      "Bodrum",
+      "Fethiye",
+      "Antalya"
+    ],
+    "highlights": {
+      "tr": [
+        "Bodrum",
+        "Fethiye",
+        "Antalya"
+      ],
+      "en": [
+        "Bodrum",
+        "Fethiye",
+        "Antalya"
+      ],
+      "ru": [
+        "Bodrum",
+        "Fethiye",
+        "Antalya"
+      ]
+    },
+    "image": "/assets/turkey.svg",
+    "category": "package",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-turkey-gulet-7-days",
+    "slug": "turkey-gulet-7-days",
+    "title": {
+      "tr": "Gulet Gezili 7 Gün Türkiye Rotası",
+      "en": "Seven-Day Turkey Route with Gulet Cruise",
+      "ru": "7 дней по Турции с круизом на гулете"
+    },
+    "summary": {
+      "tr": "Kapadokya, Pamukkale, Fethiye gulet çevresinde planlanabilecek 7 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 7-day route built around Kapadokya, Pamukkale, Fethiye gulet. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 7 дн. по направлениям: Kapadokya, Pamukkale, Fethiye gulet. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 7,
+    "durationHours": null,
+    "destination": "Turkish Coast",
+    "route": [
+      "Istanbul",
+      "Cappadocia",
+      "Pamukkale",
+      "Fethiye"
+    ],
+    "highlights": {
+      "tr": [
+        "Kapadokya",
+        "Pamukkale",
+        "Fethiye gulet"
+      ],
+      "en": [
+        "Kapadokya",
+        "Pamukkale",
+        "Fethiye gulet"
+      ],
+      "ru": [
+        "Kapadokya",
+        "Pamukkale",
+        "Fethiye gulet"
+      ]
+    },
+    "image": "/assets/turkey.svg",
+    "category": "package",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-antalya-ephesus-pamukkale-4-days",
+    "slug": "antalya-ephesus-pamukkale-4-days",
+    "title": {
+      "tr": "4 Gün Antalya, Efes ve Pamukkale",
+      "en": "Four Days: Antalya, Ephesus & Pamukkale",
+      "ru": "4 дня: Анталья, Эфес и Памуккале"
+    },
+    "summary": {
+      "tr": "Antalya, Efes, Pamukkale çevresinde planlanabilecek 4 günlük gezi. Program, kalkış tarihi ve hizmetler teyitle belirlenir.",
+      "en": "A 4-day route built around Antalya, Efes, Pamukkale. Itinerary, departures and inclusions require confirmation.",
+      "ru": "Маршрут на 4 дн. по направлениям: Antalya, Efes, Pamukkale. Даты, программа и услуги требуют подтверждения."
+    },
+    "durationDays": 4,
+    "durationHours": null,
+    "destination": "Türkiye Highlights",
+    "route": [
+      "Istanbul",
+      "Antalya",
+      "Ephesus",
+      "Pamukkale"
+    ],
+    "highlights": {
+      "tr": [
+        "Antalya",
+        "Efes",
+        "Pamukkale"
+      ],
+      "en": [
+        "Antalya",
+        "Efes",
+        "Pamukkale"
+      ],
+      "ru": [
+        "Antalya",
+        "Efes",
+        "Pamukkale"
+      ]
+    },
+    "image": "/assets/turkey.svg",
+    "category": "package",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  },
+  {
+    "id": "ref-antalya-pamukkale-kusadasi-day",
+    "slug": "antalya-pamukkale-kusadasi-day",
+    "title": {
+      "tr": "Antalya–Pamukkale–Kuşadası Günübirlik Rota",
+      "en": "Antalya to Kusadasi via Pamukkale",
+      "ru": "Анталья — Памуккале — Кушадасы за день"
+    },
+    "summary": {
+      "tr": "Antalya, Pamukkale, Kuşadası çevresinde yaklaşık 14 saatlik deneyim fikri. Hizmetler, süre ve müsaitlik teyide bağlıdır.",
+      "en": "An activity idea of about 14 hours around Antalya, Pamukkale, Kuşadası. Duration, services and availability need confirmation.",
+      "ru": "Идея экскурсии продолжительностью около 14 ч.: Antalya, Pamukkale, Kuşadası. Условия и доступность уточняются."
+    },
+    "durationDays": 1,
+    "durationHours": 14,
+    "destination": "Pamukkale",
+    "route": [
+      "Antalya",
+      "Pamukkale",
+      "Kusadasi"
+    ],
+    "highlights": {
+      "tr": [
+        "Antalya",
+        "Pamukkale",
+        "Kuşadası"
+      ],
+      "en": [
+        "Antalya",
+        "Pamukkale",
+        "Kuşadası"
+      ],
+      "ru": [
+        "Antalya",
+        "Pamukkale",
+        "Kuşadası"
+      ]
+    },
+    "image": "/assets/pamukkale.svg",
+    "category": "day_tour",
+    "featured": false,
+    "status": "research_reference",
+    "sourceUrl": "https://getturkiyetours.com/",
+    "sourceDescription": "Public tour listing used as product/route research only; not a supplier agreement.",
+    "verificationNotes": [
+      "Product idea based on public route/duration facts; no operator agreement exists.",
+      "No sales price, schedule, availability, inclusions, guide language or cancellation policy has been confirmed.",
+      "Do not reproduce source photography, reviews or original marketing copy."
+    ]
+  }
+]

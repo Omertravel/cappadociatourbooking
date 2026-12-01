@@ -1,0 +1,113 @@
+[
+  {
+    "id": "cap-2d-ist",
+    "slug": "2-days-cappadocia-from-istanbul",
+    "durationDays": 2,
+    "route": ["Istanbul", "Cappadocia", "Istanbul"],
+    "destination": "Cappadocia",
+    "image": "/assets/cappadocia.svg",
+    "featured": true,
+    "status": "draft_requires_confirmation",
+    "guideLanguage": "English",
+    "sourceFile": "2 Days Cappadocia Tour from Istanbul(3).pdf",
+    "title": {"tr": "İstanbul Çıkışlı 2 Günlük Kapadokya Turu", "en": "2 Days Cappadocia Tour from Istanbul", "ru": "Каппадокия на 2 дня из Стамбула"},
+    "summary": {"tr": "Kuzey ve Güney Kapadokya, mağara oteli konaklaması ve İstanbul bağlantılı uçuşlarla iki günlük keşif.", "en": "Explore North and South Cappadocia, with cave-hotel accommodation and flights via Istanbul.", "ru": "Северная и Южная Каппадокия за два дня: пещерный отель и перелёты из Стамбула."},
+    "highlights": {"tr": ["Göreme Açık Hava Müzesi", "Paşabağ ve Devrent Vadileri", "Kaymaklı Yeraltı Şehri"], "en": ["Göreme Open-Air Museum", "Paşabağ and Devrent Valleys", "Kaymaklı Underground City"], "ru": ["Музей под открытым небом Гёреме", "Долины Пашабаг и Деврент", "Подземный город Каймаклы"]},
+    "days": [
+      {"day":1,"title":{"tr":"İstanbul'dan uçuş ve Kuzey Kapadokya","en":"Flight from Istanbul and North Cappadocia","ru":"Перелёт из Стамбула и Северная Каппадокия"},"text":{"tr":"Sabah otelden havalimanına transfer ve Kapadokya uçuşu. Karşılama sonrası Göreme Panorama, Uçhisar Kalesi, Paşabağ, Devrent, Göreme Açık Hava Müzesi, Kızılırmak, Ürgüp ve Avanos çevresinde rehberli gezi. Akşam Göreme'de otele transfer.","en":"Early hotel pickup, airport transfer and flight to Cappadocia. Guided visits to Göreme Panorama, Uçhisar Castle, Paşabağ, Devrent Valley, Göreme Open-Air Museum, Kızılırmak River and the Ürgüp and Avanos area. Evening transfer to a Göreme hotel.","ru":"Ранний трансфер из отеля в аэропорт и перелёт в Каппадокию. Экскурсия с гидом: панорама Гёреме, крепость Учхисар, Пашабаг, Деврент, музей Гёреме, Кызылырмак, Ургюп и Аванос. Ночёвка в Гёреме."}},
+      {"day":2,"title":{"tr":"Güney Kapadokya ve İstanbul'a dönüş","en":"South Cappadocia and return to Istanbul","ru":"Южная Каппадокия и возвращение в Стамбул"},"text":{"tr":"Opsiyonel balon uçuşunun ardından kahvaltı ve çıkış. Meskendir ve Gül Vadileri, Çavuşin Köyü, Güvercinlik ve Aşk Vadisi panoraması ile Kaymaklı Yeraltı Şehri ziyaretleri. Havalimanı transferi, İstanbul'a uçuş ve otele transfer.","en":"Optional balloon experience (not included), breakfast and checkout. Visit Meskendir and Rose Valleys, Çavuşin village, Pigeon Valley, Love Valley viewpoints and Kaymaklı Underground City. Airport transfer and flight back to Istanbul, followed by hotel transfer.","ru":"По желанию — полёт на шаре (не включён), затем завтрак и выезд. Долины Мескендир и Розовая, деревня Чавушин, Голубиная долина, панорама Долины Любви и подземный город Каймаклы. Возвращение в Стамбул."}}
+    ],
+    "included": {"tr":["Programdaki iç hat uçuşları","Programdaki konaklama","Programdaki transferler","Tur taşımaları, belirtilen öğünler ve giriş ücretleri","Bakanlık lisanslı profesyonel rehber","Yurt içi vergiler"],"en":["Domestic flights specified in itinerary","Accommodation specified in itinerary","Transfers specified in itinerary","Tour transport, listed meals and entrance fees","Professionally licensed guide","Domestic taxes"],"ru":["Внутренние перелёты по программе","Проживание по программе","Трансферы по программе","Транспорт, питание и входные билеты по программе","Лицензированный гид","Внутренние налоги"]},
+    "excluded": {"tr":["Yemeklerdeki içecekler (kahvaltı içecekleri hariç)","Sıcak hava balonu turu","Akşam yemekleri","Bahşişler","Kişisel giderler ve sağlık hizmetleri"],"en":["Drinks with meals except breakfast drinks","Hot-air balloon tour","Dinner","Tips","Personal expenses and medical services"],"ru":["Напитки, кроме напитков за завтраком","Полёт на воздушном шаре","Ужины","Чаевые","Личные и медицинские расходы"]},
+    "tiers": {
+      "economic":{"perPersonUSD":625,"singleSupplementUSD":255,"hotels":["Garden Inn Cappadocia","Milagre Cave Hotel"]},
+      "comfort":{"perPersonUSD":735,"singleSupplementUSD":295,"hotels":["Hera Cave Suites (standard)","Avilla Cave Hotel","Imperial Cave Hotel","Doors of Cappadocia Hotel"]},
+      "high":{"perPersonUSD":860,"singleSupplementUSD":355,"hotels":["Hera Cave Suites (suite)","Imperial Cave Suites (suite)","Yunak Evleri Hotel","Kelebek Cave Hotel"]}
+    },
+    "verificationNotes": ["Source uses a different travel agency name; replace supplier commitments only after operator approval.","Flight inventory, hotels, pickup schedule and USD prices are not confirmed.","Guide language in price table is English; other languages require pricing." ]
+  },
+  {
+    "id": "eph-pam-2d-ist",
+    "slug": "2-days-ephesus-pamukkale-from-istanbul",
+    "durationDays":2,
+    "route":["Istanbul","Izmir","Ephesus","Kusadasi","Pamukkale","Istanbul"],
+    "destination":"Ephesus & Pamukkale",
+    "image":"/assets/ephesus.svg",
+    "featured":true,
+    "status":"draft_requires_confirmation",
+    "guideLanguage":"English",
+    "sourceFile":"2 Days Ephesus and Pamukkale Tour from Istanbul(3).pdf",
+    "title":{"tr":"İstanbul Çıkışlı 2 Günlük Efes ve Pamukkale Turu","en":"2 Days Ephesus and Pamukkale Tour from Istanbul","ru":"Эфес и Памуккале на 2 дня из Стамбула"},
+    "summary":{"tr":"Efes Antik Kenti, Meryem Ana Evi ve Pamukkale travertenlerini kapsayan kültür rotası.","en":"A two-day heritage journey through ancient Ephesus, the House of Virgin Mary and Pamukkale's white terraces.","ru":"Два дня среди древнего Эфеса, Дома Девы Марии и белых террас Памуккале."},
+    "highlights":{"tr":["Efes Antik Kenti","Meryem Ana Evi","Hierapolis ve travertenler"],"en":["Ancient Ephesus","House of Virgin Mary","Hierapolis and travertines"],"ru":["Древний Эфес","Дом Девы Марии","Иераполис и травертины"]},
+    "days":[
+      {"day":1,"title":{"tr":"İzmir'e uçuş ve Efes turu","en":"Flight to Izmir and Ephesus","ru":"Перелёт в Измир и экскурсия в Эфес"},"text":{"tr":"Sabah İstanbul'dan İzmir'e uçuş ve karşılanma. Artemis Tapınağı, Efes Antik Kenti, Celsus Kütüphanesi, Hadrian Tapınağı, antik tiyatro ve Meryem Ana Evi gezisi. Ardından konaklama için otele transfer.","en":"Early flight from Istanbul to Izmir. Visit the Temple of Artemis, Ephesus ancient city, Library of Celsus, Temple of Hadrian, the theatre and the House of Virgin Mary. Transfer to hotel at the end of the day.","ru":"Утренний перелёт из Стамбула в Измир. Храм Артемиды, древний Эфес, библиотека Цельса, храм Адриана, театр и Дом Девы Марии. Трансфер в отель."}},
+      {"day":2,"title":{"tr":"Pamukkale ve İstanbul'a dönüş","en":"Pamukkale and return to Istanbul","ru":"Памуккале и возвращение в Стамбул"},"text":{"tr":"Kahvaltı ve çıkışın ardından Pamukkale ve Hierapolis gezisi: antik kapılar, nekropol, tiyatro ve beyaz travertenler. Kleopatra Havuzu veya Hierapolis Arkeoloji Müzesi ziyareti program koşullarına bağlıdır. Denizli'den İstanbul'a uçuş ve transfer.","en":"After breakfast, drive to Pamukkale and Hierapolis. Explore ancient gates, the necropolis, theatre and white travertine terraces. Cleopatra's Pool or the archaeological museum may be visited depending on arrangements. Fly back to Istanbul from Denizli.","ru":"После завтрака поездка в Памуккале и Иераполис: древние ворота, некрополь, театр и белоснежные травертины. Бассейн Клеопатры или музей — по условиям программы. Возвращение в Стамбул через Денизли."}}
+    ],
+    "included":{"tr":["Programdaki iç hat uçuşları","Programdaki konaklama ve transferler","Tur ulaşımı, öğle yemekleri ve giriş ücretleri","Lisanslı profesyonel rehber","Belirtilen öğünler ve vergiler"],"en":["Domestic flights in itinerary","Accommodation and transfers in itinerary","Tour transport, lunches and entrances","Licensed professional guide","Listed meals and domestic taxes"],"ru":["Перелёты по программе","Проживание и трансферы","Транспорт, обеды и входные билеты","Лицензированный гид","Питание и налоги по программе"]},
+    "excluded":{"tr":["Kahvaltı içecekleri dışındaki içecekler","Akşam yemeği","Bahşişler","Kişisel giderler ve sağlık hizmetleri"],"en":["Drinks other than breakfast drinks","Dinner","Tips","Personal and medical expenses"],"ru":["Напитки, кроме напитков за завтраком","Ужин","Чаевые","Личные и медицинские расходы"]},
+    "tiers":{
+      "economic":{"perPersonUSD":580,"singleSupplementUSD":310,"hotels":["Istankoy Hotel","Ilayda Hotel"]},
+      "comfort":{"perPersonUSD":670,"singleSupplementUSD":385,"hotels":["Ilayda Avantgarde Hotel","Efe Boutique Hotel","TNR Boutique"]},
+      "high":{"perPersonUSD":780,"singleSupplementUSD":495,"hotels":["Charisma Deluxe Hotel","Elite World Kusadasi"]}
+    },
+    "verificationNotes":["Different travel agency name appears in source.","PDF mentions Cleopatra Pool visit but does not unambiguously specify separate pool admission coverage.","Hotels, pricing and flight availability must be reconfirmed."]
+  },
+  {
+    "id":"cap-pam-3d",
+    "slug":"3-days-cappadocia-pamukkale",
+    "durationDays":3,
+    "route":["Istanbul","Cappadocia","Kusadasi","Pamukkale","Istanbul"],
+    "destination":"Cappadocia & Pamukkale",
+    "image":"/assets/pamukkale.svg",
+    "featured":true,
+    "status":"draft_requires_confirmation",
+    "guideLanguage":"English",
+    "sourceFile":"3 Days Pamukkale and Cappadocia Tour(3).pdf",
+    "title":{"tr":"3 Günlük Kapadokya ve Pamukkale Turu","en":"3 Days Pamukkale and Cappadocia Tour","ru":"Каппадокия и Памуккале за 3 дня"},
+    "summary":{"tr":"Kapadokya vadilerinden Pamukkale travertenlerine uzanan, ulaşım alternatifleri teyit gerektiren gezi.","en":"From Cappadocia's valleys to the terraces of Pamukkale; connections require date-based confirmation.","ru":"От долин Каппадокии до террас Памуккале; переезды требуют подтверждения по дате."},
+    "highlights":{"tr":["Kuzey ve Güney Kapadokya","Yeraltı şehri","Pamukkale ve Hierapolis"],"en":["North and South Cappadocia","Underground city","Pamukkale and Hierapolis"],"ru":["Северная и Южная Каппадокия","Подземный город","Памуккале и Иераполис"]},
+    "days":[
+      {"day":1,"title":{"tr":"İstanbul'dan Kapadokya'ya uçuş","en":"Flight from Istanbul to Cappadocia","ru":"Перелёт из Стамбула в Каппадокию"},"text":{"tr":"Sabah erken saatlerde havalimanı transferi ve Kapadokya uçuşu. Göreme Panorama, Uçhisar, Paşabağ, Devrent, Göreme Açık Hava Müzesi, Kızılırmak, Ürgüp ve Avanos ziyaretleri. Göreme'de konaklama.","en":"Early transfer and flight from Istanbul. North Cappadocia visits: Göreme Panorama, Uçhisar, Paşabağ, Devrent, Göreme Open-Air Museum, Kızılırmak, Ürgüp and Avanos. Overnight in Göreme.","ru":"Ранний трансфер и перелёт из Стамбула. Панорама Гёреме, Учхисар, Пашабаг, Деврент, музей Гёреме, Кызылырмак, Ургюп и Аванос. Ночёвка в Гёреме."}},
+      {"day":2,"title":{"tr":"Güney Kapadokya ve ulaşım","en":"South Cappadocia and onward transfer","ru":"Южная Каппадокия и переезд"},"text":{"tr":"PDF başlığı 'Kuzey Kapadokya' dese de içerikte Ortahisar, Aşk ve Kızıl Vadi, Çavuşin ve yeraltı şehri yer alır. Ardından İzmir uçuşu/Kuşadası konaklaması veya gecelik otobüs alternatifi anlatılır. Bu günün kesin rotası ve uçuş seçeneği teyit edilmelidir.","en":"The source heading says 'North Cappadocia', but the description lists Ortahisar, Love and Red Valleys, Çavuşin and an underground city. It then proposes flight to Izmir with a Kuşadası stay, or a night-bus alternative. Route and flight availability must be confirmed.","ru":"В заголовке источника указана Северная Каппадокия, но в программе — Ортахисар, Долина Любви, Красная долина, Чавушин и подземный город. Далее предлагается перелёт в Измир или ночной автобус. Маршрут нужно подтвердить."}},
+      {"day":3,"title":{"tr":"Pamukkale, Hierapolis ve dönüş","en":"Pamukkale, Hierapolis and return","ru":"Памуккале, Иераполис и возвращение"},"text":{"tr":"Pamukkale ve Hierapolis turu, antik kent ve beyaz travertenler; Kleopatra Antik Havuzu seçeneği. Denizli havalimanına transfer ve İstanbul'a dönüş uçuşu.","en":"Guided Pamukkale and Hierapolis tour, including the ancient city and white terraces, with an option to see Cleopatra's Antique Pool. Transfer to Denizli airport and flight back to Istanbul.","ru":"Экскурсия по Памуккале и Иераполису, древний город и белые террасы; возможен бассейн Клеопатры. Трансфер в аэропорт Денизли и перелёт в Стамбул."}}
+    ],
+    "included":{"tr":["Programda belirtilen uçuşlar","Programda belirtilen transferler","Tur taşıması, öğle yemeği ve giriş ücretleri","Lisanslı profesyonel rehber","Belirtilen öğünler ve vergiler"],"en":["Flights mentioned in itinerary","Transfers mentioned in itinerary","Tour transport, lunches and admission fees","Licensed professional guide","Listed meals and taxes"],"ru":["Перелёты по программе","Трансферы по программе","Транспорт, обеды и входные билеты","Лицензированный гид","Питание и налоги по программе"]},
+    "excluded":{"tr":["Kahvaltı içecekleri dışındaki içecekler","Sıcak hava balonu turu","Akşam yemekleri","Bahşişler","Kişisel giderler ve sağlık hizmetleri"],"en":["Drinks other than breakfast drinks","Hot-air balloon tour","Dinner","Tips","Personal and medical expenses"],"ru":["Напитки, кроме напитков за завтраком","Полёт на шаре","Ужины","Чаевые","Личные и медицинские расходы"]},
+    "tiers":{
+      "economic":{"perPersonUSD":940,"singleSupplementUSD":455,"hotels":["Garden Inn Cappadocia","Holiday Cave Hotel","Milagre Cave Hotel","Ascension Cave Hotel","Istankoy Hotel (Kusadasi)","Ilayda Hotel (Kusadasi)","Marina Hotel (Kusadasi)"]},
+      "comfort":{"perPersonUSD":1120,"singleSupplementUSD":540,"hotels":["Hera Cave Suites (standard)","Avilla Cave Hotel","Imperial Cave Hotel","Doors of Cappadocia Hotel","Ilayda Avantgarde Hotel (Kusadasi)","Efe Boutique Hotel (Kusadasi)","La Vista Boutique Hotel (Kusadasi)","TNR Boutique Hotel (Kusadasi)"]},
+      "high":{"perPersonUSD":1385,"singleSupplementUSD":700,"hotels":["Hera Cave Suites (suite)","Imperial Cave Suites (suite)","Yunak Evleri Hotel","Aza Cave Hotel","Kelebek Cave Hotel","Charisma Deluxe Hotel (Kusadasi)","DoubleTree by Hilton (Kusadasi)"]}
+    },
+    "verificationNotes":["Day 2 PDF heading says North Cappadocia; route description is South Cappadocia.","Cappadocia to Izmir direct flight is date-dependent; document suggests overnight bus as an alternative.","Accommodation is described and hotel lists are present but not explicitly enumerated under Included.","Hot-air balloon tour excluded; supplier and availability to be confirmed."]
+  },
+  {
+    "id":"turkey-4d",
+    "slug":"4-days-turkey-tour",
+    "durationDays":4,
+    "route":["Istanbul","Cappadocia","Izmir","Ephesus","Pamukkale","Istanbul"],
+    "destination":"Turkey Highlights",
+    "image":"/assets/turkey.svg",
+    "featured":true,
+    "status":"draft_requires_confirmation",
+    "guideLanguage":"English",
+    "sourceFile":"4 Days Turkey Tour(3).pdf",
+    "title":{"tr":"4 Günlük Türkiye Turu: Kapadokya, Efes ve Pamukkale","en":"4 Days Turkey Tour","ru":"Тур по Турции на 4 дня"},
+    "summary":{"tr":"Kapadokya'nın vadileri, Efes'in antik kalıntıları ve Pamukkale'nin bembeyaz travertenleri.","en":"Experience Cappadocia's valleys, the ancient wonders of Ephesus and Pamukkale's white terraces.","ru":"Долины Каппадокии, античный Эфес и белоснежные террасы Памуккале за четыре дня."},
+    "highlights":{"tr":["Kuzey ve Güney Kapadokya","Efes Antik Kenti","Pamukkale travertenleri"],"en":["North and South Cappadocia","Ancient Ephesus","Pamukkale travertines"],"ru":["Северная и Южная Каппадокия","Древний Эфес","Травертины Памуккале"]},
+    "days":[
+      {"day":1,"title":{"tr":"Kapadokya'ya uçuş ve Kuzey turu","en":"Flight to Cappadocia and northern tour","ru":"Перелёт в Каппадокию и северный маршрут"},"text":{"tr":"İstanbul'dan uçuş sonrası Göreme Panorama, Uçhisar, Paşabağ, Devrent, Göreme Açık Hava Müzesi, Kızılırmak, Ürgüp ve Avanos. Göreme'de geceleme.","en":"Fly from Istanbul to Cappadocia. Guided visits to Göreme Panorama, Uçhisar, Paşabağ, Devrent, Göreme Open-Air Museum, Kızılırmak, Ürgüp and Avanos. Overnight in Göreme.","ru":"Перелёт из Стамбула. Панорама Гёреме, Учхисар, Пашабаг, Деврент, музей Гёреме, Кызылырмак, Ургюп и Аванос. Ночёвка в Гёреме."}},
+      {"day":2,"title":{"tr":"Güney Kapadokya ve İzmir'e geçiş","en":"South Cappadocia and transfer to Izmir","ru":"Южная Каппадокия и перелёт в Измир"},"text":{"tr":"Opsiyonel balon turu; Ortahisar, Aşk Vadisi, Kızıl Vadi, Çavuşin ve yeraltı şehri gezisi. Ardından İzmir'e uçuş ve Kuşadası'nda konaklama.","en":"Optional balloon experience, then Ortahisar, Love Valley, Red Valley, Çavuşin and underground city. Fly to Izmir and transfer to accommodation in Kuşadası.","ru":"По желанию — полёт на шаре. Ортахисар, Долина Любви, Красная долина, Чавушин и подземный город. Перелёт в Измир и размещение в Кушадасы."}},
+      {"day":3,"title":{"tr":"Efes Antik Kenti","en":"Ephesus ancient city","ru":"Древний Эфес"},"text":{"tr":"Artemis Tapınağı, Efes Antik Kenti, Meryem Ana Evi ve İsabey Camii; Kuşadası'na dönüş ve konaklama.","en":"Visit the Temple of Artemis, Ephesus ancient city, House of Virgin Mary and İsabey Mosque. Return to Kuşadası for the evening.","ru":"Храм Артемиды, древний Эфес, Дом Девы Марии и мечеть Исабей. Возвращение в Кушадасы."}},
+      {"day":4,"title":{"tr":"Pamukkale ve İstanbul'a uçuş","en":"Pamukkale and return to Istanbul","ru":"Памуккале и возвращение в Стамбул"},"text":{"tr":"Pamukkale, Hierapolis, beyaz travertenler ve Kleopatra Havuzu seçeneği. Denizli'den İstanbul'a uçuş ve otel transferi.","en":"Visit Pamukkale, Hierapolis and the white travertines, with the Cleopatra Pool option. Fly back to Istanbul from Denizli and transfer to your hotel.","ru":"Памуккале, Иераполис и белые травертины; возможен бассейн Клеопатры. Перелёт из Денизли в Стамбул."}}
+    ],
+    "included":{"tr":["Programdaki uçuşlar ve konaklamalar","Programdaki transferler","Tur ulaşımı, öğle yemekleri ve giriş ücretleri","Lisanslı rehber","Belirtilen öğünler ve vergiler"],"en":["Flights and accommodation in the itinerary","Transfers in the itinerary","Tour transport, lunches and entrance fees","Licensed guide","Listed meals and taxes"],"ru":["Перелёты и проживание по программе","Трансферы","Транспорт, обеды и входные билеты","Лицензированный гид","Питание и налоги"]},
+    "excluded":{"tr":["Kahvaltı içecekleri dışındaki içecekler","Sıcak hava balonu turu","Akşam yemekleri","Bahşişler","Kişisel giderler ve sağlık hizmetleri"],"en":["Drinks except breakfast drinks","Hot-air balloon tour","Dinner","Tips","Personal and medical expenses"],"ru":["Напитки, кроме напитков за завтраком","Полёт на воздушном шаре","Ужины","Чаевые","Личные и медицинские расходы"]},
+    "tiers":{
+      "economic":{"perPersonUSD":1150,"singleSupplementUSD":540,"hotels":["Garden Inn Cappadocia","Milagre Cave Hotel","Istankoy Hotel (Kusadasi)","Ilayda Hotel (Kusadasi)"]},
+      "comfort":{"perPersonUSD":1370,"singleSupplementUSD":680,"hotels":["Hera Cave Suites (standard)","Avilla Cave Hotel","Imperial Cave Hotel","Doors of Cappadocia Hotel","Ilayda Avantgarde Hotel (Kusadasi)","Efe Boutique Hotel (Kusadasi)"]},
+      "high":{"perPersonUSD":1660,"singleSupplementUSD":920,"hotels":["Hera Cave Suites (suite)","Imperial Cave Suites (suite)","Yunak Evleri Hotel","Kelebek Cave Hotel","Charisma Deluxe Hotel (Kusadasi)","Elite World Kusadasi"]}
+    },
+    "verificationNotes":["Intercity and domestic flight schedules must be confirmed for chosen date.","Hotels are examples or similar according to source PDFs.","Source fares are not validated as current sellable prices."]
+  }
+]
