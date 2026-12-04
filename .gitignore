@@ -1,0 +1,21 @@
+# Dependencies and build output
+node_modules/
+dist/
+.vinext/
+.next/
+next-env.d.ts
+.cloudflare/
+.wrangler/
+*.tsbuildinfo
+
+# Local secrets and environment (never commit)
+.env
+.env.*
+.dev.vars
+.dev.vars.*
+
+# Logs and OS files
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db

@@ -257,18 +257,24 @@ export function EnquiryForm({
       cache: 'no-store',
     })
       .then((response) =>
-        response.ok ? response.json() : null
+        response.ok
+          ? (response.json() as Promise<Record<string, unknown>>)
+          : null
       )
       .then((data) => {
         if (active && data) {
+          const text = (value: unknown) =>
+            typeof value === 'string' ? value : undefined;
+
           setOptions({
             enabled: data.enabled === true,
-            siteKey: data.siteKey,
-            privacyUrl: data.privacyUrl,
+            siteKey: text(data.siteKey),
+            privacyUrl: text(data.privacyUrl),
             marketingConsentEnabled:
               data.marketingConsentEnabled === true,
-            marketingConsentVersion:
-              data.marketingConsentVersion,
+            marketingConsentVersion: text(
+              data.marketingConsentVersion
+            ),
           });
         }
       })

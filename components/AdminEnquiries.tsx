@@ -22,7 +22,7 @@ export function AdminEnquiries(){
    const url='/api/admin/enquiries'+(status==='all'?'':`?status=${encodeURIComponent(status)}`);
    const resp=await fetch(url,{credentials:'same-origin',cache:'no-store'});
    if(!resp.ok) throw new Error(resp.status===403?'Yetkili giriş gerekli. Yönetim panelini Cloudflare Access üzerinden açın.':'Talepler yüklenemedi. Veritabanı ve Access ayarlarını kontrol edin.');
-   const data=await resp.json();setItems(data.enquiries||[]);setError('');
+   const data=await resp.json() as {enquiries?:Enquiry[]};setItems(Array.isArray(data.enquiries)?data.enquiries:[]);setError('');
   }catch(e){setItems([]);setError(e instanceof Error?e.message:'Bilinmeyen hata');}
   finally{setLoading(false);}
  },[status]);
