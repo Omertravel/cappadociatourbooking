@@ -15,6 +15,7 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {Miniflare} from 'miniflare';
 import {createEnquiry} from '../lib/enquiries.mjs';
+import {attachMarketingStatus} from '../lib/consent-status.mjs';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const read = (p) => fs.readFileSync(path.join(root, p), 'utf8');
@@ -94,6 +95,13 @@ try {
   const plan = (await DB.prepare("EXPLAIN QUERY PLAN SELECT event_type FROM marketing_consent_events WHERE channel='email' AND destination='x' ORDER BY id DESC LIMIT 1").all()).results.map((r) => r.detail).join(' | ');
   ok(/idx_marketing_consent_contact_channel/.test(plan), `latest-state query uses index (${plan})`);
 
+  // 4b) Admin panel status read from real D1
+  const adminRows = (await DB.prepare('SELECT id,reference,contact_email,contact_phone FROM enquiries ORDER BY id').all()).results;
+  const admin = await attachMarketingStatus(DB, adminRows);
+  const row = admin.enquiries.find((e) => e.reference === withConsent.reference);
+  ok(admin.available && row.marketing.email.state === 'opt_out' && row.marketing.whatsapp.state === 'opt_in' && row.marketing.sms.state === 'none', 'admin status: email withdrawn, WhatsApp opt-in, SMS none');
+  ok(admin.enquiries.find((e) => e.reference === 'CTB-EXISTING-0001').marketing.email.state === 'none', 'admin status: older enquiry without consent shows none');
+
   // 5) Constraint rejects a forged opt-in without proof
   let rejected = false;
   try { await DB.prepare(`INSERT INTO marketing_consent_events (channel,destination,event_type,consent_version,locale,source,occurred_at) VALUES ('sms','+905551112233','opt_in','v1','tr','iys','2026-12-06T09:00:00.000Z')`).run(); }
@@ -106,6 +114,8 @@ try {
   let status = null;
   try { await call({marketingConsent: {email: true, version: '2026-12-v1-draft'}}, {...config, DB: DB2}); } catch (e) { status = e.status; }
   ok(status === 503 && (await count(DB2, 'enquiries')) === 0, 'consent insert fails -> 503 and enquiry rolled back (0 rows)');
+  const noTable = await attachMarketingStatus(DB2, [{id: 1, reference: 'X', contact_email: 'a@example.org', contact_phone: null}]);
+  ok(noTable.available === false && noTable.enquiries[0].marketing === null, 'admin list still loads when 0002 is missing');
 
   console.log(`\nenquiries=${await count(DB, 'enquiries')} consent_events=${await count(DB, 'marketing_consent_events')}`);
 } finally {
