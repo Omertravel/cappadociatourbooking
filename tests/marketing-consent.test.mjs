@@ -42,17 +42,35 @@ test('unknown version, locale or channel has no wording', () => {
   assert.equal(getConsentText(DRAFT, 'tr', 'toString'), null);
 });
 
-test('form copy matches the server wording until the form imports the module', () => {
-  // Protects against the checkbox text and the recorded hash drifting apart.
+test('form shows the exact server wording instead of its own copy', () => {
+  // The checkbox text and the recorded hash must never drift apart.
   const form = read('components/EnquiryForm.tsx');
-  const keys = {email: 'marketingEmail', sms: 'marketingSms', whatsapp: 'marketingWhatsApp'};
-  for (const locale of CONSENT_LOCALES) {
-    for (const channel of MARKETING_CHANNELS) {
-      const text = getConsentText(DRAFT, locale, channel);
-      assert.ok(form.includes(`'${text}'`), `${locale}/${channel} differs from EnquiryForm.tsx`);
+  assert.match(form, /from '\.\.\/lib\/marketing-consent\.mjs'/);
+  assert.match(form, /getConsentText\(options\.marketingConsentVersion, lang, channel\)/);
+  for (const channel of MARKETING_CHANNELS) assert.ok(form.includes(`consentText('${channel}')`), channel);
+  for (const version of Object.keys(MARKETING_CONSENT_TEXTS)) {
+    for (const locale of CONSENT_LOCALES) {
+      for (const channel of MARKETING_CHANNELS) {
+        assert.ok(!form.includes(getConsentText(version, locale, channel)), `${version}/${locale}/${channel} is hard-coded in the form`);
+      }
     }
   }
-  assert.ok(Object.values(keys).every((key) => form.includes(key)));
+});
+
+test('every translated server error exists in the API and in all three languages', () => {
+  const form = read('components/EnquiryForm.tsx');
+  const api = read('lib/enquiries.mjs');
+  const block = form.match(/const SERVER_ERRORS[^{]*\{([\s\S]*?)\n\};/);
+  assert.ok(block, 'SERVER_ERRORS map not found');
+  const pairs = [...block[1].matchAll(/'([^']+)':\s*'([A-Za-z]+)'/g)];
+  assert.ok(pairs.length >= 9);
+  for (const [, message, key] of pairs) {
+    assert.ok(api.includes(`'${message}'`), `API no longer sends: ${message}`);
+    for (const locale of CONSENT_LOCALES) {
+      const section = form.match(new RegExp(`\\n  ${locale}: \\{([\\s\\S]*?)\\n  \\},`));
+      assert.ok(section && new RegExp(`\\n    ${key}:`).test(section[1]), `${locale}.${key} missing`);
+    }
+  }
 });
 
 test('marketing consent is off unless explicitly configured with approved wording', () => {

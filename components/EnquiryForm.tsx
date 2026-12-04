@@ -5,6 +5,11 @@ import {useEffect, useRef, useState} from 'react';
 import type {FormEvent} from 'react';
 import {useLanguage} from './LanguageProvider';
 import type {Tier} from '../lib/catalog';
+import {
+  getConsentText,
+  normalizeMarketingPhone,
+} from '../lib/marketing-consent.mjs';
+import type {MarketingChannel} from '../lib/marketing-consent.mjs';
 
 type Props = {
   slug: string;
@@ -57,12 +62,18 @@ const copy = {
     marketingTitle: 'Kampanya izinleri (isteğe bağlı)',
     marketingInfo:
       'Bu tercihler teklif talebinizi etkilemez. İstemediğiniz kanalları işaretlemeyebilirsiniz.',
-    marketingEmail:
-      'E-posta üzerinden kampanya, indirim kuponu ve bana özel tur teklifleri almak istiyorum.',
-    marketingSms:
-      'SMS üzerinden kampanya, indirim kuponu ve özel teklifler almak istiyorum.',
-    marketingWhatsApp:
-      'WhatsApp üzerinden kampanya, indirim kuponu ve özel teklifler almak istiyorum.',
+    // Checkbox wording comes from lib/marketing-consent.mjs (server-recorded).
+    phoneHint:
+      'SMS veya WhatsApp izni için telefonu ülke koduyla yazın (ör. +90 5xx xxx xx xx).',
+    reload:
+      'Form güncellendi. Lütfen sayfayı yenileyip tekrar deneyin.',
+    date: 'Lütfen ileri bir seyahat tarihi seçin.',
+    invalidEmail: 'E-posta adresi geçersiz.',
+    invalidPhone: 'Telefon numarası geçersiz.',
+    marketingNeedsEmail:
+      'E-posta ile kampanya almak için e-posta adresinizi girin.',
+    marketingNeedsPhone:
+      'SMS veya WhatsApp ile kampanya almak için telefonu ülke koduyla girin (ör. +90).',
 
     submit: 'Talep kaydet',
     loading: 'Gönderiliyor...',
@@ -91,12 +102,17 @@ const copy = {
     marketingTitle: 'Marketing preferences (optional)',
     marketingInfo:
       'These preferences do not affect your enquiry. You can leave all options unchecked.',
-    marketingEmail:
-      'I would like to receive campaigns, discount codes and personalized travel offers by email.',
-    marketingSms:
-      'I would like to receive campaigns, discount codes and special offers by SMS.',
-    marketingWhatsApp:
-      'I would like to receive campaigns, discount codes and special offers through WhatsApp.',
+    phoneHint:
+      'For SMS or WhatsApp offers, enter your phone with country code (e.g. +44 7xxx xxxxxx).',
+    reload:
+      'The form has been updated. Please reload the page and try again.',
+    date: 'Please choose a future travel date.',
+    invalidEmail: 'Please enter a valid email address.',
+    invalidPhone: 'Please enter a valid phone number.',
+    marketingNeedsEmail:
+      'Enter your email address to receive offers by email.',
+    marketingNeedsPhone:
+      'Enter your phone number with country code (e.g. +1) to receive offers by SMS or WhatsApp.',
 
     submit: 'Submit enquiry',
     loading: 'Sending...',
@@ -126,12 +142,17 @@ const copy = {
       'Согласие на рекламные сообщения (необязательно)',
     marketingInfo:
       'Выбор этих параметров не влияет на отправку запроса. Все пункты можно оставить неотмеченными.',
-    marketingEmail:
-      'Я хочу получать акции, промокоды и персональные предложения по электронной почте.',
-    marketingSms:
-      'Я хочу получать акции, промокоды и специальные предложения по SMS.',
-    marketingWhatsApp:
-      'Я хочу получать акции, промокоды и специальные предложения через WhatsApp.',
+    phoneHint:
+      'Для предложений по SMS или WhatsApp укажите телефон с кодом страны (например, +7 9xx xxx-xx-xx).',
+    reload:
+      'Форма обновилась. Пожалуйста, обновите страницу и попробуйте снова.',
+    date: 'Выберите будущую дату поездки.',
+    invalidEmail: 'Укажите корректный адрес эл. почты.',
+    invalidPhone: 'Укажите корректный номер телефона.',
+    marketingNeedsEmail:
+      'Укажите эл. почту, чтобы получать предложения по эл. почте.',
+    marketingNeedsPhone:
+      'Укажите телефон с кодом страны (например, +7), чтобы получать предложения по SMS или WhatsApp.',
 
     submit: 'Отправить',
     loading: 'Отправка...',
@@ -143,6 +164,38 @@ const copy = {
       'Не удалось сохранить запрос. Напишите в WhatsApp.',
   },
 };
+
+type CopyKey = keyof (typeof copy)['tr'];
+
+// Server error messages (lib/enquiries.mjs) shown in the visitor's language.
+// Anything not listed falls back to a status-based or generic message.
+const SERVER_ERRORS: Record<string, CopyKey> = {
+  'Choose a valid travel date': 'date',
+  'Please enter your name': 'required',
+  'Email or telephone is required': 'required',
+  'Invalid email address': 'invalidEmail',
+  'Invalid phone number': 'invalidPhone',
+  'Security verification failed': 'security',
+  'Marketing preferences have changed. Please reload the page and try again.':
+    'reload',
+  'Enter an email address to receive offers by email':
+    'marketingNeedsEmail',
+  'Enter your phone number with country code (e.g. +90) to receive offers by SMS or WhatsApp':
+    'marketingNeedsPhone',
+};
+
+function localizeServerError(
+  l: (typeof copy)['tr'],
+  message: unknown,
+  status: number
+) {
+  if (typeof message === 'string' && message in SERVER_ERRORS) {
+    return l[SERVER_ERRORS[message]];
+  }
+  if (status === 409) return l.reload;
+  if (status === 403) return l.security;
+  return l.fail;
+}
 
 function getPrivacyUrl(value?: string) {
   if (!value) return '/privacy';
@@ -308,10 +361,26 @@ export function EnquiryForm({
 
   // This must only be true when the backend confirms
   // that it can persist consent evidence in D1.
+  // The checkbox wording is the exact text the server will hash and record
+  // for this version; if this page does not know the version, show nothing.
+  const consentText = (channel: MarketingChannel) =>
+    getConsentText(options.marketingConsentVersion, lang, channel);
+
   const marketingReady =
     options.marketingConsentEnabled === true &&
     typeof options.marketingConsentVersion === 'string' &&
-    options.marketingConsentVersion.trim().length > 0;
+    options.marketingConsentVersion.trim().length > 0 &&
+    consentText('email') !== null &&
+    consentText('sms') !== null &&
+    consentText('whatsapp') !== null;
+
+  const phoneChannelChosen =
+    Boolean(phone.trim()) && (marketingSms || marketingWhatsApp);
+
+  const phoneNeedsCountryCode =
+    marketingReady &&
+    phoneChannelChosen &&
+    normalizeMarketingPhone(phone) === null;
 
   async function submit(
     event: FormEvent<HTMLFormElement>
@@ -326,6 +395,12 @@ export function EnquiryForm({
       (!email.trim() && !phone.trim())
     ) {
       setError(l.required);
+      return;
+    }
+
+    // Checked before sending so the Turnstile token is not spent on it.
+    if (phoneNeedsCountryCode) {
+      setError(l.marketingNeedsPhone);
       return;
     }
 
@@ -372,21 +447,28 @@ export function EnquiryForm({
         body: JSON.stringify(payload),
       });
 
-      const result = await response.json();
+      let result: {reference?: unknown; error?: unknown} | null = null;
 
-      if (!response.ok) {
-        throw new Error(
-          typeof result.error === 'string'
-            ? result.error
-            : l.fail
+      try {
+        result = await response.json();
+      } catch {
+        result = null;
+      }
+
+      if (
+        !response.ok ||
+        !result ||
+        typeof result.reference !== 'string'
+      ) {
+        setError(
+          localizeServerError(l, result?.error, response.status)
         );
+        return;
       }
 
       setReference(result.reference);
-    } catch (e) {
-      setError(
-        e instanceof Error ? e.message : l.fail
-      );
+    } catch {
+      setError(l.fail);
     } finally {
       setBusy(false);
       setToken('');
@@ -567,7 +649,7 @@ export function EnquiryForm({
                     setMarketingEmail(e.target.checked);
                   }}
                 />
-                <span>{l.marketingEmail}</span>
+                <span>{consentText('email')}</span>
               </label>
 
               <label className="form-check">
@@ -582,7 +664,7 @@ export function EnquiryForm({
                     setMarketingSms(e.target.checked);
                   }}
                 />
-                <span>{l.marketingSms}</span>
+                <span>{consentText('sms')}</span>
               </label>
 
               <label className="form-check">
@@ -599,8 +681,17 @@ export function EnquiryForm({
                     );
                   }}
                 />
-                <span>{l.marketingWhatsApp}</span>
+                <span>{consentText('whatsapp')}</span>
               </label>
+
+              {phoneNeedsCountryCode && (
+                <p
+                  className="form-notice"
+                  role="status"
+                >
+                  {l.phoneHint}
+                </p>
+              )}
             </fieldset>
           )}
 
