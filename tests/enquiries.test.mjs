@@ -6,7 +6,7 @@ const tours=JSON.parse(fs.readFileSync(new URL('../data/tours.json',import.meta.
 const refs=JSON.parse(fs.readFileSync(new URL('../data/reference-tours.json',import.meta.url),'utf8'));
 const find=slug=>[...tours,...refs].find(t=>t.slug===slug);
 const future=new Date('2027-01-01T00:00:00.000Z');
-const input={slug:tours[0].slug,tier:'comfort',adults:2,singleRooms:0,travelDate:'2027-05-15',name:'Demo Guest',email:'demo@example.org',phone:'',notes:'Window seat',consent:true,locale:'en',website:'',turnstileToken:'test-valid-token'};
+const input={slug:tours[0].slug,tier:'comfort',adults:2,singleRooms:0,travelDate:'2027-05-15',name:'Demo Guest',email:'demo@example.org',phone:'',notes:'Window seat',locale:'en',website:'',turnstileToken:'test-valid-token'};
 test('validate two guest source quote without trusting client totals',()=>{
  const entry=validateEnquiry({...input,totalUSD:1},find,future);
  assert.equal(entry.indicativeTotalUSD,1470);
@@ -29,8 +29,14 @@ test('reference product allows request without fabricated price',()=>{
  assert.equal(entry.kind,'research_reference');
  assert.throws(()=>validateEnquiry({...input,slug:refs[0].slug,tier:'comfort',singleRooms:0},find,future));
 });
-test('reject invalid dates, missing contacts, missing consent and honeypot',()=>{
- for(const patch of [{travelDate:'2026-11-01'},{travelDate:'2027-02-30'},{email:'',phone:''},{email:'bad!'},{consent:false},{name:''},{adults:0},{adults:2.4},{website:'bot-entry'},{slug:'no-such-tour'}]){
+test('privacy notice is information, not a required consent checkbox',()=>{
+ // KVKK aydinlatmasi bir onay kutusu degildir; teklif talebi onay olmadan gonderilebilir.
+ assert.equal(validateEnquiry(input,find,future).email,'demo@example.org');
+ assert.equal(validateEnquiry({...input,consent:false},find,future).email,'demo@example.org');
+ assert.equal('consent' in validateEnquiry({...input,consent:true},find,future),false);
+});
+test('reject invalid dates, missing contacts and honeypot',()=>{
+ for(const patch of [{travelDate:'2026-11-01'},{travelDate:'2027-02-30'},{email:'',phone:''},{email:'bad!'},{name:''},{adults:0},{adults:2.4},{website:'bot-entry'},{slug:'no-such-tour'}]){
   assert.throws(()=>validateEnquiry({...input,...patch},find,future),EnquiryError,JSON.stringify(patch));
  }
  assert.equal(validateEnquiry({...input,email:'',phone:'+90 (537) 367-8067'},find,future).phone,'+90 (537) 367-8067');
