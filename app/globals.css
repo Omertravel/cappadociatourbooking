@@ -31,6 +31,7 @@
 .admin-toolbar label,.admin-enquiry label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:700;color:#415e4e}
 .admin-toolbar select,.admin-enquiry select{border:1px solid #d9e3d8;background:#fff;padding:10px;border-radius:4px;min-width:180px}
 .admin-toolbar button{border:1px solid #285e4b;color:#285e4b;padding:11px 20px;font-weight:700;background:#fff;cursor:pointer}
+.admin-consent-actions{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}.admin-consent-actions button{border:1px solid #a47a46;color:#84603a;background:#fff;padding:7px 12px;font-size:11px;font-weight:700;cursor:pointer}.admin-consent-actions button:disabled{opacity:.55;cursor:default}
 .admin-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .admin-enquiry{background:#fff;border:1px solid #e0e7df;padding:25px;min-width:0;box-shadow:0 8px 30px #174a3a0d}
 .admin-enquiry h2{font:600 24px Georgia,serif;color:#1d5040;margin:18px 0 12px}

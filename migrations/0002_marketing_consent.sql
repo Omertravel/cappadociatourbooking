@@ -67,6 +67,16 @@ CREATE TABLE IF NOT EXISTS marketing_consent_events (
   occurred_at TEXT NOT NULL
     CHECK(occurred_at GLOB '[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]T*Z'),
 
+  -- Verified Cloudflare Access e-mail of the staff member who recorded an
+  -- admin_verified event (e.g. a withdrawal requested by phone).
+  recorded_by TEXT
+    CHECK(recorded_by IS NULL OR length(recorded_by) <= 160),
+
+  CHECK(
+    source <> 'admin_verified'
+    OR (recorded_by IS NOT NULL AND length(trim(recorded_by)) > 0)
+  ),
+
   -- An opt-in must name the consent version and the exact wording hash.
   CHECK(
     event_type = 'opt_out'

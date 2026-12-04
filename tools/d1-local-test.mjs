@@ -16,6 +16,7 @@ import {fileURLToPath} from 'node:url';
 import {Miniflare} from 'miniflare';
 import {createEnquiry} from '../lib/enquiries.mjs';
 import {attachMarketingStatus} from '../lib/consent-status.mjs';
+import {recordAdminWithdrawal} from '../lib/consent-withdrawal.mjs';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const read = (p) => fs.readFileSync(path.join(root, p), 'utf8');
@@ -101,6 +102,15 @@ try {
   const row = admin.enquiries.find((e) => e.reference === withConsent.reference);
   ok(admin.available && row.marketing.email.state === 'opt_out' && row.marketing.whatsapp.state === 'opt_in' && row.marketing.sms.state === 'none', 'admin status: email withdrawn, WhatsApp opt-in, SMS none');
   ok(admin.enquiries.find((e) => e.reference === 'CTB-EXISTING-0001').marketing.email.state === 'none', 'admin status: older enquiry without consent shows none');
+
+  // 4c) Admin records a WhatsApp withdrawal (e.g. customer phoned)
+  const target = await DB.prepare('SELECT id FROM enquiries WHERE reference=?').bind(withConsent.reference).first();
+  const before4c = await count(DB, 'marketing_consent_events');
+  const w1 = await recordAdminWithdrawal({DB, enquiryId: target.id, channel: 'whatsapp', adminEmail: 'Owner@Example.org', privacyVersion: '2026-12-draft', now: new Date('2026-12-06T10:00:00Z')});
+  const w2 = await recordAdminWithdrawal({DB, enquiryId: target.id, channel: 'whatsapp', adminEmail: 'owner@example.org', privacyVersion: '2026-12-draft'});
+  ok(w1.recorded && w2.alreadyWithdrawn && (await count(DB, 'marketing_consent_events')) === before4c + 1, 'admin withdrawal appends one opt_out row; repeat is a no-op');
+  const after4c = (await attachMarketingStatus(DB, adminRows)).enquiries.find((e) => e.reference === withConsent.reference).marketing.whatsapp;
+  ok(after4c.state === 'opt_out' && after4c.source === 'admin_verified' && after4c.by === 'owner@example.org', 'admin panel shows WhatsApp withdrawn by owner@example.org');
 
   // 5) Constraint rejects a forged opt-in without proof
   let rejected = false;
