@@ -93,6 +93,8 @@ Acmadan once:
 
 1. `migrations/0003_booking_confirmations.sql` once YEREL D1'de denenmeli (`npm run test:d1`),
    sonra canli D1'e uygulanmali. Yalnizca yeni tablo ve indeks ekler.
+   **Durum (5 Aralik 2026): 0003 canli D1'e uygulandi** (sema dosyayla birebir; tum tablolar 0 kayit).
+   Uygulama oncesi Time Travel bookmark: `0000000d-00000002-00005138-b6211217661e561cf32f714e359cc698`.
 2. Cloudflare panelinde Email Service (Email Sending) bolumunde
    `cappadociatourbooking.com` gonderici alan adi olarak eklenmeli; Cloudflare'in
    onerdigi SPF/DKIM DNS kayitlari eklenip dogrulanmali.
