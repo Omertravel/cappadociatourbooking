@@ -88,35 +88,6 @@ export default function PrivacyPage() {
           </p>
         </header>
 
-        <div
-          role="note"
-          style={{
-            background: "#fff3df",
-            border: "1px solid #e7c995",
-            padding: "22px",
-            marginBottom: "25px",
-            lineHeight: 1.8,
-            color: "#6e5127",
-            fontSize: "14px",
-          }}
-        >
-          <strong>Yayın öncesi taslak</strong>
-          <p style={{ margin: "8px 0 0" }}>
-            Bu metin henüz nihai olarak onaylanmamıştır.
-            Veri saklama süreleri, pazarlama izinleri,
-            üçüncü taraf hizmet sağlayıcıları,
-            yurt dışına veri aktarımı ve hukuki
-            dayanaklar doğrulanmadan resmi aydınlatma
-            metni olarak kullanılmamalıdır.
-          </p>
-          <p style={{ margin: "8px 0 0" }}>
-            Bu sayfadaki planlanan saklama ve pazarlama
-            uygulamaları, teknik sistemlerde ayrıca
-            hayata geçirilmeli ve hukuki incelemeden
-            geçirilmelidir.
-          </p>
-        </div>
-
         <section style={sectionStyle}>
           <h2 style={headingStyle}>01 — Veri Sorumlusu</h2>
 
@@ -174,18 +145,9 @@ export default function PrivacyPage() {
           </ul>
 
           <p style={paragraphStyle}>
-            Ayrı bir pazarlama izin sistemi kullanıma
-            alındığında, tercih edilen iletişim kanalı,
-            izin veya ret tercihi, tercih tarihi ve
-            ilgili izin metninin sürümü de işlenebilir.
-            Bu veriler teklif ve rezervasyon
-            kayıtlarından ayrı olarak yönetilir.
-          </p>
-
-          <p style={paragraphStyle}>
-            Teklif talebinde bulunabilmek için
-            kampanya ve tanıtım mesajlarına ilişkin
-            pazarlama izni verilmesi zorunlu değildir.
+            Web sitemiz üzerinden kampanya, reklam veya tanıtım amaçlı
+            ticari elektronik ileti (SMS, e-posta vb.) gönderilmez;
+            bu amaçla ayrıca bir izin de istenmez.
           </p>
         </section>
 
@@ -222,6 +184,11 @@ export default function PrivacyPage() {
               organizasyonlarının yürütülmesi
             </li>
             <li>
+              Rezervasyonunuz kesinleştiğinde rezervasyon
+              onayı ve seyahatinize ilişkin bilgilendirme
+              e-postası gönderilmesi
+            </li>
+            <li>
               Web sitesi güvenliğinin sağlanması ve
               otomatik başvuruların önlenmesi
             </li>
@@ -230,24 +197,6 @@ export default function PrivacyPage() {
               yerine getirilmesi
             </li>
           </ul>
-
-          <p style={paragraphStyle}>
-            Ayrı ve geçerli pazarlama izni alınması
-            halinde; izin verilen iletişim kanalları
-            üzerinden kampanyalar, özel indirimler,
-            kişiselleştirilmiş tur teklifleri ve
-            promosyonlar hakkında bilgilendirme
-            yapılması da amaçlar arasında yer alabilir.
-          </p>
-
-          <p style={paragraphStyle}>
-            Pazarlama amacıyla iletişim kurulması,
-            teklif değerlendirme ve rezervasyon
-            işlemlerinden bağımsız olarak yönetilir.
-            Pazarlama izni vermeyen müşterilerin
-            tur veya teklif talepleri bu nedenle
-            reddedilmez.
-          </p>
 
           <p style={paragraphStyle}>
             Bir teklif talebinin iletilmesi, tek başına
@@ -297,25 +246,10 @@ export default function PrivacyPage() {
           </p>
 
           <p style={paragraphStyle}>
-            Kampanya, reklam ve tanıtım faaliyetleri
-            için ayrıca açık rıza veya ticari
-            elektronik ileti onayı gereken
-            durumlarda, ilgili izinler bağımsız
-            olarak alınır ve yönetilir.
-          </p>
-
-          <p style={paragraphStyle}>
             Aydınlatma metninin sunulması,
             kişisel verilerin işlenmesine yönelik
             genel bir açık rıza alınması
             anlamına gelmez.
-          </p>
-
-          <p style={paragraphStyle}>
-            Nihai hukuki sebepler, fiili veri
-            işleme faaliyetlerine ve ilgili
-            veri kategorilerine göre veri
-            sorumlusu tarafından doğrulanacaktır.
           </p>
         </section>
 
@@ -375,9 +309,11 @@ export default function PrivacyPage() {
           </p>
 
           <p style={paragraphStyle}>
-            Web sitesi altyapısı, güvenlik ve
-            talep yönetimi kapsamında Cloudflare
-            gibi teknoloji hizmet sağlayıcılarından
+            Web sitesi altyapısı, güvenlik,
+            talep yönetimi ve rezervasyon onayı
+            e-postalarının gönderilmesi kapsamında
+            Cloudflare gibi teknoloji ve e-posta
+            gönderim hizmet sağlayıcılarından
             yararlanılabilir.
           </p>
 
@@ -389,8 +325,8 @@ export default function PrivacyPage() {
           </p>
 
           <p style={paragraphStyle}>
-            Cloudflare ve WhatsApp gibi
-            hizmetlerin kullanılması nedeniyle,
+            Bu teknoloji ve iletişim
+            hizmetlerinin kullanılması nedeniyle,
             henüz rezervasyon kesinleşmeden
             de teknik verilerin veya iletişim
             içeriklerinin yurt dışında işlenmesi
@@ -406,14 +342,6 @@ export default function PrivacyPage() {
             9. maddesinde öngörülen uygulanabilir
             şartlar ve hukuki güvenceler
             sağlandığında gerçekleştirilebilir.
-          </p>
-
-          <p style={paragraphStyle}>
-            Yurt dışı aktarım mekanizmaları,
-            ilgili alıcı kuruluşlar, veri
-            kategorileri ve aktarım yapılan
-            ülkeler doğrulanarak nihai
-            aydınlatma metninde açıklanacaktır.
           </p>
         </section>
 
@@ -434,14 +362,8 @@ export default function PrivacyPage() {
             <strong>
               Rezervasyona dönüşmeyen teklif talepleri:
             </strong>{" "}
-            Henüz nihai onaya sunulmamış
-            saklama planına göre, bu kayıtlar
-            teklif tarihinden itibaren
-            en fazla 12 ay saklanacak şekilde
-            değerlendirilmiştir.
-            Bu süre, gerçek operasyonel ihtiyaç
-            ve hukuki dayanak doğrulandıktan
-            sonra kesinleştirilecektir.
+            Bu kayıtlar, teklif tarihinden
+            itibaren en fazla 12 ay saklanır.
           </p>
 
           <p style={paragraphStyle}>
@@ -453,61 +375,6 @@ export default function PrivacyPage() {
             kişisel veriler uygun yöntemlerle
             silinir, yok edilir veya anonim
             hale getirilir.
-          </p>
-
-          <p style={paragraphStyle}>
-            <strong>
-              Pazarlama izinleri ve iletişim tercihleri:
-            </strong>{" "}
-            Kampanya ve tanıtım faaliyetleri
-            için alınan izinler, teklif ve
-            rezervasyon kayıtlarından ayrı
-            olarak yönetilir.
-          </p>
-
-          <p style={paragraphStyle}>
-            İzin tarihi, izin kapsamı, iletişim
-            kanalı, izin metninin sürümü ve
-            izin veya ret değişiklikleri,
-            ilgili hukuki yükümlülükler
-            çerçevesinde kayıt altına alınabilir.
-          </p>
-
-          <p style={paragraphStyle}>
-            Pazarlama amacıyla tutulan kişisel
-            verilerin saklanma ihtiyacı,
-            planlanan politika kapsamında
-            en geç 24 ayda bir yeniden
-            değerlendirilecektir.
-          </p>
-
-          <p style={paragraphStyle}>
-            Bu değerlendirme süresi, kişisel
-            verilerin 24 ay boyunca koşulsuz
-            saklanabileceği veya pazarlama
-            izninin süresiz veri saklama
-            yetkisi verdiği anlamına gelmez.
-          </p>
-
-          <p style={paragraphStyle}>
-            <strong>
-              Pazarlama izninin geri çekilmesi:
-            </strong>{" "}
-            Ticari elektronik ileti izninin
-            geri çekilmesi halinde, ilgili
-            iletişim kanalındaki pazarlama
-            gönderimleri mevzuatta öngörülen
-            süreler içinde durdurulur.
-          </p>
-
-          <p style={paragraphStyle}>
-            Ret tercihinin uygulanması,
-            yeniden izinsiz ileti gönderiminin
-            önlenmesi ve hukuki yükümlülüklerin
-            yerine getirilmesi için gerekli
-            sınırlı kayıtlar, uygun hukuki
-            dayanak mevcut olduğu ölçüde
-            korunabilir.
           </p>
 
           <p style={paragraphStyle}>
@@ -527,17 +394,6 @@ export default function PrivacyPage() {
             kalktığında kişisel veriler
             mevzuata uygun olarak silinir,
             yok edilir veya anonimleştirilir.
-          </p>
-
-          <p style={paragraphStyle}>
-            <strong>Yayın öncesi not:</strong>{" "}
-            Belirtilen 12 aylık saklama
-            yaklaşımı ve 24 aylık değerlendirme
-            periyodu henüz taslak niteliğindedir.
-            Şirketin fiili operasyonları,
-            saklama ve imha prosedürleri
-            ile hukuki yükümlülükleri
-            doğrultusunda kesinleştirilecektir.
           </p>
         </section>
 
@@ -679,16 +535,6 @@ export default function PrivacyPage() {
               yazılı veya elektronik başvuru
               yöntemlerine uyulmalıdır.
             </p>
-
-            <p style={paragraphStyle}>
-              Ticari elektronik ileti
-              tercihlerinizi ayrıca ilgili
-              iletişimde sunulan ret
-              yöntemi üzerinden veya
-              uygulanabilir İleti Yönetim
-              Sistemi kanallarından
-              yönetebilirsiniz.
-            </p>
           </div>
         </section>
 
@@ -704,7 +550,7 @@ export default function PrivacyPage() {
           <br />
           Cappadocia Deluxe Turizm Ticaret Limited Şirketi
           <br />
-          Bu sayfa hukuki inceleme aşamasındaki taslaktır.
+          Son güncelleme: Aralık 2026
         </footer>
       </article>
     </main>
