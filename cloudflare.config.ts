@@ -26,6 +26,13 @@ const requiredForEnquiries = [
 const enableMarketingConsent =
   enableEnquiries && process.env.CTB_ENABLE_MARKETING_CONSENT === 'true';
 
+// Signed unsubscribe links need the MARKETING_LINK_SECRET Workers secret.
+// They are on whenever consent collection is on. After collection is switched
+// off, keep CTB_ENABLE_MARKETING_LINKS=true so links in earlier messages
+// still work.
+const enableMarketingLinks =
+  enableMarketingConsent || process.env.CTB_ENABLE_MARKETING_LINKS === 'true';
+
 if (enableMarketingConsent && !plain('CTB_MARKETING_CONSENT_VERSION')) {
   throw new Error('MARKETING CONSENT BLOCKED: Missing CTB_MARKETING_CONSENT_VERSION.');
 }
@@ -65,6 +72,8 @@ export default defineConfig({
       // An undeclared secret is not available to runtime; the API fails closed.
       // Cloudflare requires the secret at deploy time whenever this is enabled.
       ...(enableEnquiries ? { TURNSTILE_SECRET: bindings.secret() } : {}),
+      // At least 32 random characters; never stored in source control.
+      ...(enableMarketingLinks ? { MARKETING_LINK_SECRET: bindings.secret() } : {}),
     },
   }),
 });

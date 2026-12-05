@@ -75,7 +75,7 @@ try {
   // 3) createEnquiry against real D1
   const input = {slug: tours[0].slug, tier: 'comfort', adults: 2, singleRooms: 0, travelDate: '2027-05-15', name: 'Local Test', email: 'Local.Test@Example.org', phone: '+90 (555) 111-2233', notes: '', locale: 'tr', website: '', turnstileToken: 'local-test-token'};
   const config = {ENQUIRY_ACTIVE: 'true', TURNSTILE_SITE_KEY: 'k', TURNSTILE_SECRET: 's', PRIVACY_NOTICE_VERSION: '2026-12-draft', PRIVACY_NOTICE_URL: 'https://example.org/privacy',
-    MARKETING_CONSENT_ACTIVE: 'true', MARKETING_CONSENT_VERSION: '2026-12-v1-draft', MARKETING_CONSENT_ALLOW_DRAFT: 'true', DB};
+    MARKETING_CONSENT_ACTIVE: 'true', MARKETING_CONSENT_VERSION: '2026-12-v1-draft', MARKETING_CONSENT_ALLOW_DRAFT: 'true', MARKETING_LINK_SECRET: 'local-test-link-secret-0123456789abcdef', DB};
   const now = new Date('2026-12-05T10:00:00Z');
   const call = (patch, cfg = config) => createEnquiry({input: {...input, ...patch}, config: cfg, getCatalogItem: find, verifyCaptcha: async () => true, now});
 

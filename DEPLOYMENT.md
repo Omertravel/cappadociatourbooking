@@ -62,6 +62,10 @@ Asagidakiler tamamlanmadan `CTB_ENABLE_MARKETING_CONSENT=true` yapma:
 - `lib/marketing-consent.mjs` icine hukuken onaylanmis, sonu `-draft` ile bitmeyen yeni bir metin surumu eklenmeli.
   Taslak surumler calisma aninda reddedilir.
 - Izin geri cekme (opt-out) yolu ve IYS aktarim sureci hazir olmali.
+- `MARKETING_LINK_SECRET` Workers secret olarak tanimlanmali (en az 32 rastgele karakter).
+  Abonelikten cikma baglantilari (`/unsubscribe?t=...`) bu anahtarla imzalanir; anahtar yoksa kampanya kutulari acilmaz.
+  Anahtar degistirilirse daha once gonderilen baglantilar gecersiz olur.
+- Kampanya izni toplama sonradan kapatilirsa eski baglantilar calismaya devam etsin diye `CTB_ENABLE_MARKETING_LINKS=true` birak.
 
 Ayarlar (secret degil):
 

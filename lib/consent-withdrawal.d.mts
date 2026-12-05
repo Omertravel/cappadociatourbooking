@@ -7,3 +7,11 @@ export function recordAdminWithdrawal(options: {
   privacyVersion?: unknown;
   now?: Date;
 }): Promise<WithdrawalResult>;
+export function recordSelfServiceOptOut(options: {
+  DB: unknown;
+  channel: unknown;
+  destination: unknown;
+  locale?: unknown;
+  privacyVersion?: unknown;
+  now?: Date;
+}): Promise<WithdrawalResult>;

@@ -13,7 +13,7 @@ const VERSION='2026-12-v1-draft';
 const input={slug:tours[0].slug,tier:'comfort',adults:2,singleRooms:0,travelDate:'2027-05-15',name:'Demo Guest',email:'Demo@Example.org',phone:'+90 (537) 367-8067',notes:'',locale:'en',website:'',turnstileToken:'test-valid-token'};
 const baseConfig={ENQUIRY_ACTIVE:'true',TURNSTILE_SITE_KEY:'site-key',TURNSTILE_SECRET:'secret',PRIVACY_NOTICE_VERSION:'2026-11-v1',PRIVACY_NOTICE_URL:'https://example.org/privacy'};
 // Draft wording is only allowed here, in tests; production config cannot set this flag.
-const marketingConfig={...baseConfig,MARKETING_CONSENT_ACTIVE:'true',MARKETING_CONSENT_VERSION:VERSION,MARKETING_CONSENT_ALLOW_DRAFT:'true'};
+const marketingConfig={...baseConfig,MARKETING_CONSENT_ACTIVE:'true',MARKETING_CONSENT_VERSION:VERSION,MARKETING_CONSENT_ALLOW_DRAFT:'true',MARKETING_LINK_SECRET:'test-link-secret-0123456789abcdef-XYZ'};
 
 function recorderDB({failBatch=false}={}){
  const runs=[];const batches=[];
@@ -33,6 +33,9 @@ test('marketing checkboxes stay off unless enquiries and approved wording are bo
  assert.equal(marketingConsentIsEnabled({...marketingConfig}),false);
  assert.equal(marketingConsentIsEnabled({...baseConfig,DB:{}}),false);
  assert.equal(marketingConsentIsEnabled({...marketingConfig,DB:{},MARKETING_CONSENT_ALLOW_DRAFT:undefined}),false);
+ // No opt-in without a working unsubscribe link secret.
+ assert.equal(marketingConsentIsEnabled({...marketingConfig,DB:{},MARKETING_LINK_SECRET:undefined}),false);
+ assert.equal(marketingConsentIsEnabled({...marketingConfig,DB:{},MARKETING_LINK_SECRET:'too-short'}),false);
 });
 
 test('enquiry without marketing choices is saved alone, exactly as before',async()=>{
