@@ -27,6 +27,12 @@ test('reject forged, expired and modified Access tokens',async()=>{
  assert.equal(await verifyAccessJwt(await sign({email:'other@example.org'}),config),null);
  assert.equal(await verifyAccessJwt(await sign({}, {alg:'none'}),config),null);
  const jwt=await sign();
- assert.equal(await verifyAccessJwt(jwt.slice(0,-2)+'xx',config),null);
+ // Change a full 6-bit character inside the signature. (Replacing the last
+ // characters can hit base64 padding bits and leave the bytes unchanged.)
+ const [head,payload,signature]=jwt.split('.');
+ const i=20;
+ const tampered=`${head}.${payload}.${signature.slice(0,i)}${signature[i]==='A'?'B':'A'}${signature.slice(i+1)}`;
+ assert.notEqual(tampered,jwt);
+ assert.equal(await verifyAccessJwt(tampered,config),null);
  assert.equal(await verifyAccessJwt(null,config),null);
 });

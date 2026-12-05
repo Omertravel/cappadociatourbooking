@@ -1,5 +1,6 @@
 import source from '../data/tours.json';
 import research from '../data/reference-tours.json';
+import experienceData from '../data/experiences.json';
 
 export type Lang = 'tr' | 'en' | 'ru';
 export type Tier = 'economic' | 'comfort' | 'high';
@@ -22,11 +23,22 @@ export type ReferenceTour = {
   title:LocalText; summary:LocalText; highlights:LocalItems;
   verificationNotes:string[];
 };
-export type CatalogEntry = Tour | ReferenceTour;
+/** The agency's own bookable Cappadocia experiences (balloon, day tours, activities). */
+export type Experience = {
+  id:string; slug:string; category:'balloon'|'day_tour'|'activity'; status:'bookable'; featured:boolean;
+  destination:string; route:string[]; durationDays:number; durationText:LocalText|null;
+  image:string; priceFromEUR:number|null;
+  title:LocalText; summary:LocalText; highlights:LocalItems; included:LocalItems; availability:LocalText;
+};
+export type CatalogEntry = Tour | ReferenceTour | Experience;
 export const tours = source as Tour[];
 export const referenceTours = research as ReferenceTour[];
-export const catalogItems:CatalogEntry[] = [...tours, ...referenceTours];
+export const experiences = experienceData as Experience[];
+export const catalogItems:CatalogEntry[] = [...experiences, ...tours, ...referenceTours];
 export const isResearchTour = (value:CatalogEntry): value is ReferenceTour => value.status==='research_reference';
+export const isExperience = (value:CatalogEntry): value is Experience => value.status==='bookable';
+export const isPackageTour = (value:CatalogEntry): value is Tour => value.status==='draft_requires_confirmation';
+export function eur(amount:number):string { return new Intl.NumberFormat('en-IE', {style:'currency',currency:'EUR',maximumFractionDigits:0}).format(amount); }
 export function findCatalogEntry(slug:string):CatalogEntry|undefined {return catalogItems.find(t=>t.slug===slug);}
 export const tierOrder:Tier[] = ['economic','comfort','high'];
 export const tierLabels: Record<Lang, Record<Tier,string>> = {

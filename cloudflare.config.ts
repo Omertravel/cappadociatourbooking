@@ -20,6 +20,34 @@ const requiredForEnquiries = [
   'CTB_ADMIN_ALLOWED_EMAILS',
 ] as const;
 
+// Marketing consent is a SEPARATE opt-in on top of enquiries. It also needs
+// migration 0002 applied and an approved (non "-draft") wording version in
+// lib/marketing-consent.mjs; draft wording is refused at runtime.
+const enableMarketingConsent =
+  enableEnquiries && process.env.CTB_ENABLE_MARKETING_CONSENT === 'true';
+
+// Signed unsubscribe links need the MARKETING_LINK_SECRET Workers secret.
+// They are on whenever consent collection is on. After collection is switched
+// off, keep CTB_ENABLE_MARKETING_LINKS=true so links in earlier messages
+// still work.
+const enableMarketingLinks =
+  enableMarketingConsent || process.env.CTB_ENABLE_MARKETING_LINKS === 'true';
+
+// Booking confirmation e-mail (transactional only, sent when an administrator
+// confirms a booking). Needs migration 0003 and Cloudflare Email Service
+// enabled for the sender domain.
+const enableBookingEmail =
+  enableEnquiries && process.env.CTB_ENABLE_BOOKING_EMAIL === 'true';
+const bookingEmailFrom = plain('CTB_BOOKING_EMAIL_FROM');
+
+if (enableBookingEmail && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(bookingEmailFrom)) {
+  throw new Error('BOOKING EMAIL BLOCKED: CTB_BOOKING_EMAIL_FROM must be a sender address on your domain.');
+}
+
+if (enableMarketingConsent && !plain('CTB_MARKETING_CONSENT_VERSION')) {
+  throw new Error('MARKETING CONSENT BLOCKED: Missing CTB_MARKETING_CONSENT_VERSION.');
+}
+
 if (enableEnquiries) {
   const missing = requiredForEnquiries.filter(key => !plain(key));
   if (missing.length) {
@@ -50,9 +78,19 @@ export default defineConfig({
       ACCESS_TEAM_DOMAIN: bindings.text(plain('CTB_ACCESS_TEAM_DOMAIN')),
       ACCESS_AUD: bindings.text(plain('CTB_ACCESS_AUD')),
       ADMIN_ALLOWED_EMAILS: bindings.text(plain('CTB_ADMIN_ALLOWED_EMAILS')),
+      MARKETING_CONSENT_ACTIVE: bindings.text(enableMarketingConsent ? 'true' : 'false'),
+      MARKETING_CONSENT_VERSION: bindings.text(plain('CTB_MARKETING_CONSENT_VERSION')),
+      BOOKING_EMAIL_FROM: bindings.text(bookingEmailFrom),
+      BOOKING_EMAIL_REPLY_TO: bindings.text(plain('CTB_BOOKING_EMAIL_REPLY_TO') || 'info@cappadociatourbooking.com'),
       // An undeclared secret is not available to runtime; the API fails closed.
       // Cloudflare requires the secret at deploy time whenever this is enabled.
       ...(enableEnquiries ? { TURNSTILE_SECRET: bindings.secret() } : {}),
+      // At least 32 random characters; never stored in source control.
+      ...(enableMarketingLinks ? { MARKETING_LINK_SECRET: bindings.secret() } : {}),
+      // Can only send from the configured address; recipients are guests.
+      ...(enableBookingEmail
+        ? { BOOKING_EMAIL: bindings.sendEmail({ allowedSenderAddresses: [bookingEmailFrom] }) }
+        : {}),
     },
   }),
 });
