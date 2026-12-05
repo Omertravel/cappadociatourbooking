@@ -2,6 +2,7 @@ import {env} from 'cloudflare:workers';
 import {verifyAccessJwt,accessSettings} from '../../../../lib/access-auth.mjs';
 import {ENQUIRY_STATUSES} from '../../../../lib/enquiries.mjs';
 import {attachMarketingStatus} from '../../../../lib/consent-status.mjs';
+import {attachBookingStatus,bookingEmailIsConfigured} from '../../../../lib/booking-confirmation.mjs';
 
 export async function GET(request:Request){
   const config=env as unknown as Record<string,any>;
@@ -18,7 +19,9 @@ export async function GET(request:Request){
     const list=await query.all();
     // Read-only consent state; never fails the list if migration 0002 is missing.
     const withConsent=await attachMarketingStatus(config.DB,list.results||[]);
-    return Response.json({enquiries:withConsent.enquiries,marketingConsentAvailable:withConsent.available,viewer:verified.email,limit:100},{headers:{'cache-control':'no-store'}});
+    // Read-only booking state; never fails the list if migration 0003 is missing.
+    const withBooking=await attachBookingStatus(config.DB,withConsent.enquiries);
+    return Response.json({enquiries:withBooking.enquiries,marketingConsentAvailable:withConsent.available,bookingsAvailable:withBooking.available,bookingEmailConfigured:bookingEmailIsConfigured(config),viewer:verified.email,limit:100},{headers:{'cache-control':'no-store'}});
   } catch {
     return Response.json({error:'Could not load enquiries'}, {status:503,headers:{'cache-control':'no-store'}});
   }

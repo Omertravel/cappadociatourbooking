@@ -76,6 +76,35 @@ Ayarlar (secret degil):
 - `CTB_ENABLE_MARKETING_CONSENT=true`
 - `CTB_MARKETING_CONSENT_VERSION=<onayli_surum>`
 
+> Karar (Aralik 2026): Site kampanya/tanitim iletisi GONDERMEZ. Bu bolumdeki
+> pazarlama izni ozelligi kapali kalir; `CTB_ENABLE_MARKETING_CONSENT` acilmaz.
+
+## 3b. Rezervasyon onay e-postasi (yalnizca bilgilendirme)
+
+Yonetici panelinde "Rezervasyonu onayla ve e-posta gonder" dugmesine basildiginda
+musteriye kendi dilinde (TR/EN/RU) TEK bir "Rezervasyonunuz basariyla yapildi"
+e-postasi gider. Ayni rezervasyon icin ikinci kez gonderilmez; yalnizca basarisiz
+gonderim tekrar denenebilir. `enquiries` tablosu degistirilmez.
+
+- Bu e-postaya kampanya, indirim veya tanitim icerigi EKLENMEZ (ticari ileti olur).
+- Talep formu acik olmadan (`CTB_ENABLE_ENQUIRIES=true`) bu ozellik de acilmaz.
+
+Acmadan once:
+
+1. `migrations/0003_booking_confirmations.sql` once YEREL D1'de denenmeli (`npm run test:d1`),
+   sonra canli D1'e uygulanmali. Yalnizca yeni tablo ve indeks ekler.
+2. Cloudflare panelinde Email Service (Email Sending) bolumunde
+   `cappadociatourbooking.com` gonderici alan adi olarak eklenmeli; Cloudflare'in
+   onerdigi SPF/DKIM DNS kayitlari eklenip dogrulanmali.
+3. Gondermeden once kendi e-posta adresinle bir test talebi olusturup onayla ve
+   gelen e-postayi kontrol et.
+
+Ayarlar (secret degil):
+
+- `CTB_ENABLE_BOOKING_EMAIL=true`
+- `CTB_BOOKING_EMAIL_FROM=rezervasyon@cappadociatourbooking.com`
+- `CTB_BOOKING_EMAIL_REPLY_TO=info@cappadociatourbooking.com` (istege bagli; varsayilan budur)
+
 ## 4. Domain — Isimtescil'den Cloudflare'a
 
 **Once Workers test adresinde uygulama calismali.** Sonra:

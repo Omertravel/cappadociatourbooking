@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Local-only D1 test (npm run test:d1).
 //
-// Runs migrations 0001 + 0002 and createEnquiry() against Miniflare's
+// Runs migrations 0001 + 0002 + 0003 and createEnquiry() against Miniflare's
 // in-memory D1, i.e. the real workerd runtime with real D1 batch semantics.
 // Use it before applying a migration to the live database.
 //
@@ -17,6 +17,7 @@ import {Miniflare} from 'miniflare';
 import {createEnquiry} from '../lib/enquiries.mjs';
 import {attachMarketingStatus} from '../lib/consent-status.mjs';
 import {recordAdminWithdrawal} from '../lib/consent-withdrawal.mjs';
+import {attachBookingStatus,confirmBooking} from '../lib/booking-confirmation.mjs';
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const read = (p) => fs.readFileSync(path.join(root, p), 'utf8');
@@ -127,7 +128,22 @@ try {
   const noTable = await attachMarketingStatus(DB2, [{id: 1, reference: 'X', contact_email: 'a@example.org', contact_phone: null}]);
   ok(noTable.available === false && noTable.enquiries[0].marketing === null, 'admin list still loads when 0002 is missing');
 
-  console.log(`\nenquiries=${await count(DB, 'enquiries')} consent_events=${await count(DB, 'marketing_consent_events')}`);
+  // 7) Migration 0003 + booking confirmation e-mail (mock mailer, real D1)
+  const enquiriesBefore7 = JSON.stringify((await DB.prepare('SELECT * FROM enquiries ORDER BY id').all()).results);
+  await applyFile(DB, 'migrations/0003_booking_confirmations.sql');
+  await applyFile(DB, 'migrations/0003_booking_confirmations.sql');
+  ok(JSON.stringify((await DB.prepare('SELECT * FROM enquiries ORDER BY id').all()).results) === enquiriesBefore7, '0003 (applied twice) leaves enquiries byte-identical');
+  const outbox = [];
+  const mailer = {async send(m) { outbox.push(m); return {messageId: 'local-1'}; }};
+  const sender = 'rezervasyon@cappadociatourbooking.com';
+  const b1 = await confirmBooking({DB, mailer, from: sender, enquiryId: target.id, adminEmail: 'owner@example.org', getTourTitle: (slug, l) => find(slug)?.title?.[l]});
+  const b2 = await confirmBooking({DB, mailer, from: sender, enquiryId: target.id, adminEmail: 'owner@example.org'});
+  ok(b1.sent && b2.alreadyConfirmed && outbox.length === 1, 'booking confirmed once; second click sends nothing');
+  const bookingView = (await attachBookingStatus(DB, adminRows)).enquiries.find((e) => e.reference === withConsent.reference).booking;
+  ok(bookingView && bookingView.state === 'sent' && bookingView.by === 'owner@example.org', 'admin panel shows booking confirmed and e-mail sent');
+  ok(JSON.stringify((await DB.prepare('SELECT * FROM enquiries ORDER BY id').all()).results) === enquiriesBefore7, 'confirming a booking does not modify enquiries');
+
+  console.log(`\nenquiries=${await count(DB, 'enquiries')} consent_events=${await count(DB, 'marketing_consent_events')} bookings=${await count(DB, 'booking_confirmations')}`);
 } finally {
   await mf.dispose();
 }
