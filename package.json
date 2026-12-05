@@ -8,6 +8,7 @@
     "build": "vite build",
     "start": "vinext start",
     "test": "node --test tests/*.test.mjs",
+    "test:d1": "node tools/d1-local-test.mjs",
     "preview": "vite preview",
     "preflight": "node tools/preflight.mjs",
     "deploy": "npx @vinext/cloudflare deploy",

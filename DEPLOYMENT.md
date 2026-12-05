@@ -52,6 +52,22 @@ Gelistiricinin yerlestirecegi **secret olmayan** build/deploy ayarlari:
 Ardindan `TURNSTILE_SECRET` Workers secret bindingini Cloudflare uzerinde tanimla.
 **Bu adimdan once gercek musteri bilgilerini sisteme gonderme.**
 
+## 3a. Pazarlama izinleri (e-posta / SMS / WhatsApp) — ayri ikinci kapi
+
+Talep formu acik olsa bile kampanya kutulari ayrica acilmadikca GORUNMEZ.
+Asagidakiler tamamlanmadan `CTB_ENABLE_MARKETING_CONSENT=true` yapma:
+
+- `migrations/0002_marketing_consent.sql` once YEREL D1'de denenmeli, sonra canli D1'e uygulanmali.
+  Preview adresleri canli D1'i kullanir; preview'da test talebi gondermek canli veritabanina yazar.
+- `lib/marketing-consent.mjs` icine hukuken onaylanmis, sonu `-draft` ile bitmeyen yeni bir metin surumu eklenmeli.
+  Taslak surumler calisma aninda reddedilir.
+- Izin geri cekme (opt-out) yolu ve IYS aktarim sureci hazir olmali.
+
+Ayarlar (secret degil):
+
+- `CTB_ENABLE_MARKETING_CONSENT=true`
+- `CTB_MARKETING_CONSENT_VERSION=<onayli_surum>`
+
 ## 4. Domain — Isimtescil'den Cloudflare'a
 
 **Once Workers test adresinde uygulama calismali.** Sonra:

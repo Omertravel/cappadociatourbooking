@@ -1,0 +1,13 @@
+export type MarketingChannel = 'email' | 'sms' | 'whatsapp';
+export type ConsentLocale = 'tr' | 'en' | 'ru';
+export const MARKETING_CHANNELS: readonly MarketingChannel[];
+export const CONSENT_LOCALES: readonly ConsentLocale[];
+export const MARKETING_CONSENT_TEXTS: Readonly<Record<string, Readonly<Record<ConsentLocale, Readonly<Record<MarketingChannel, string>>>>>>;
+export function isKnownConsentVersion(version: unknown): boolean;
+export function isDraftConsentVersion(version: unknown): boolean;
+export function getConsentText(version: unknown, locale: unknown, channel: unknown): string | null;
+export function marketingConsentConfigured(config: unknown): boolean;
+export function normalizeMarketingEmail(value: unknown): string | null;
+export function normalizeMarketingPhone(value: unknown): string | null;
+export function sha256Hex(text: string): Promise<string>;
+export function consentTextHash(version: unknown, locale: unknown, channel: unknown): Promise<string | null>;
