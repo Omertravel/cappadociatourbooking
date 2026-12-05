@@ -59,6 +59,10 @@ Asagidakiler tamamlanmadan `CTB_ENABLE_MARKETING_CONSENT=true` yapma:
 
 - `migrations/0002_marketing_consent.sql` once YEREL D1'de denenmeli, sonra canli D1'e uygulanmali.
   Preview adresleri canli D1'i kullanir; preview'da test talebi gondermek canli veritabanina yazar.
+  **Durum (5 Aralik 2026): 0002 canli D1'e uygulandi** (tablo + 3 indeks; o an `enquiries` 0 kayit).
+  Uygulama oncesi Time Travel bookmark: `00000009-00000000-00005138-7a2816fa168a8a9f0c94422359209255`.
+  Komutlar elle calistirildigi icin `d1_migrations` kaydi yoktur; tum CREATE komutlari `IF NOT EXISTS`
+  oldugundan `wrangler d1 migrations apply` sonradan calistirilsa da mevcut tablo ve kayitlara dokunmaz.
 - `lib/marketing-consent.mjs` icine hukuken onaylanmis, sonu `-draft` ile bitmeyen yeni bir metin surumu eklenmeli.
   Taslak surumler calisma aninda reddedilir.
 - Izin geri cekme (opt-out) yolu ve IYS aktarim sureci hazir olmali.
