@@ -1,0 +1,300 @@
+[
+  {
+    "id": "exp-standard-balloon",
+    "slug": "standard-hot-air-balloon-tour",
+    "category": "balloon",
+    "status": "bookable",
+    "featured": true,
+    "destination": "Cappadocia",
+    "route": ["Cappadocia"],
+    "durationDays": 1,
+    "durationText": {"tr": "Yaklaşık 1 saat uçuş", "en": "About 1 hour flight", "ru": "Полёт около 1 часа"},
+    "image": "/images/site/slide4.webp",
+    "priceFromEUR": 130,
+    "title": {"tr": "Standart Sıcak Hava Balonu Turu", "en": "Standard Hot Air Balloon Tour", "ru": "Стандартный полёт на воздушном шаре"},
+    "summary": {
+      "tr": "Gün doğumunda peri bacaları ve vadilerin üzerinde süzülün; dünyanın en güzel balon rotalarından birini yaşayın.",
+      "en": "Float above the fairy chimneys and valleys at sunrise on one of the world's most beautiful balloon flight routes.",
+      "ru": "Парите над «сказочными дымоходами» и долинами на рассвете — один из самых красивых маршрутов для полётов на шаре в мире."
+    },
+    "highlights": {
+      "tr": ["Sabah erken otelden alış", "Hafif kahvaltı ve içecekler", "Uçuş öncesi güvenlik brifingi", "Yaklaşık 1 saatlik balon uçuşu", "İniş sonrası kutlama ve uçuş sertifikası", "Otele dönüş"],
+      "en": ["Early morning hotel pick-up", "Light breakfast and refreshments", "Pre-flight safety briefing", "Approximately 1-hour balloon flight", "Celebration after landing and flight certificate", "Hotel drop-off"],
+      "ru": ["Ранний трансфер из отеля", "Лёгкий завтрак и напитки", "Инструктаж по безопасности перед полётом", "Полёт на шаре около 1 часа", "Празднование после посадки и сертификат о полёте", "Трансфер обратно в отель"]
+    },
+    "included": {"tr": [], "en": [], "ru": []},
+    "availability": {"tr": "Her gün, hava koşullarına bağlı", "en": "Daily, weather permitting", "ru": "Ежедневно, при благоприятной погоде"}
+  },
+  {
+    "id": "exp-comfort-balloon",
+    "slug": "comfort-hot-air-balloon-tour",
+    "category": "balloon",
+    "status": "bookable",
+    "featured": true,
+    "destination": "Cappadocia",
+    "route": ["Cappadocia"],
+    "durationDays": 1,
+    "durationText": {"tr": "Yaklaşık 90 dakika uçuş", "en": "About 90 minutes flight", "ru": "Полёт около 90 минут"},
+    "image": "/images/site/slide1.webp",
+    "priceFromEUR": 200,
+    "title": {"tr": "Konfor Sıcak Hava Balonu Turu", "en": "Comfort Hot Air Balloon Tour", "ru": "Полёт на воздушном шаре «Комфорт»"},
+    "summary": {
+      "tr": "Gökyüzünde daha uzun zaman, akılda kalacak daha çok manzara: gün doğumunda yaklaşık 90 dakikalık uzun balon uçuşu.",
+      "en": "More time in the sky, more views to remember: an extended sunrise flight of about 90 minutes over Cappadocia.",
+      "ru": "Больше времени в небе — больше незабываемых видов: продлённый полёт на рассвете около 90 минут."
+    },
+    "highlights": {
+      "tr": ["Yaklaşık 90 dakikalık hedef uçuş süresi (operatör teyidiyle)", "Gün doğumunda peri bacaları ve vadiler panoraması", "Toplam deneyim transferlerle birlikte yaklaşık 3–4 saat", "Rota ve irtifa, hava koşullarına göre yetkili pilot tarafından belirlenir"],
+      "en": ["Target flight time of about 90 minutes (confirmed by the flight operator)", "Sunrise panorama over fairy chimneys and valleys", "Total experience about 3–4 hours including transfers", "Route and altitude set by the licensed pilot according to the weather"],
+      "ru": ["Плановое время полёта около 90 минут (по подтверждению оператора)", "Панорама рассвета над «сказочными дымоходами» и долинами", "Вся программа около 3–4 часов с учётом трансферов", "Маршрут и высоту определяет лицензированный пилот по погоде"]
+    },
+    "included": {"tr": [], "en": [], "ru": []},
+    "availability": {"tr": "Her gün, hava koşullarına bağlı", "en": "Daily, weather permitting", "ru": "Ежедневно, при благоприятной погоде"}
+  },
+  {
+    "id": "exp-red-tour",
+    "slug": "red-tour-northern-cappadocia",
+    "category": "day_tour",
+    "status": "bookable",
+    "featured": true,
+    "destination": "Cappadocia",
+    "route": ["Göreme", "Uçhisar", "Paşabağ", "Avanos"],
+    "durationDays": 1,
+    "durationText": {"tr": "6–7 saat", "en": "6–7 hours", "ru": "6–7 часов"},
+    "image": "/images/site/slide2.webp",
+    "priceFromEUR": 38,
+    "title": {"tr": "Kırmızı Tur – Kuzey Kapadokya", "en": "Red Tour – Northern Cappadocia", "ru": "Красный тур – Северная Каппадокия"},
+    "summary": {
+      "tr": "Kaya oyma kiliseler, ikonik peri bacaları ve muhteşem seyir noktalarıyla Kuzey Kapadokya'nın tarihini ve doğasını keşfedin.",
+      "en": "Discover Northern Cappadocia's rock-cut churches, iconic fairy chimneys and spectacular viewpoints with a local guide.",
+      "ru": "Пещерные церкви, знаменитые «сказочные дымоходы» и потрясающие смотровые площадки Северной Каппадокии с гидом."
+    },
+    "highlights": {
+      "tr": ["Göreme Açık Hava Müzesi", "Uçhisar Kalesi panoraması", "Aşk Vadisi panoraması", "Paşabağ (Rahipler Vadisi)", "Devrent Vadisi (Hayal Vadisi)", "Avanos çömlek atölyesi"],
+      "en": ["Göreme Open Air Museum", "Uçhisar Castle panorama", "Love Valley panorama", "Paşabağ (Monks Valley)", "Devrent Valley (Imagination Valley)", "Avanos pottery workshop"],
+      "ru": ["Музей под открытым небом Гёреме", "Панорама крепости Учхисар", "Панорама Долины любви", "Пашабаг (Долина монахов)", "Долина Деврент (Долина воображения)", "Гончарная мастерская в Аваносе"]
+    },
+    "included": {
+      "tr": ["Otelden alış ve otele bırakış", "Profesyonel İngilizce rehber", "Klimalı ulaşım", "Öğle yemeği", "Müze giriş ücretleri (rezervasyonda belirtildiği şekilde)"],
+      "en": ["Hotel pick-up and drop-off", "Professional English-speaking guide", "Air-conditioned transport", "Lunch", "Museum entrance fees (as specified in the booking)"],
+      "ru": ["Трансфер из отеля и обратно", "Профессиональный англоговорящий гид", "Транспорт с кондиционером", "Обед", "Входные билеты в музеи (как указано в бронировании)"]
+    },
+    "availability": {"tr": "Her gün", "en": "Daily", "ru": "Ежедневно"}
+  },
+  {
+    "id": "exp-green-tour",
+    "slug": "green-tour-southern-cappadocia",
+    "category": "day_tour",
+    "status": "bookable",
+    "featured": true,
+    "destination": "Cappadocia",
+    "route": ["Derinkuyu", "Ihlara", "Belisırma", "Selime"],
+    "durationDays": 1,
+    "durationText": {"tr": "7–8 saat", "en": "7–8 hours", "ru": "7–8 часов"},
+    "image": "/images/tours/green-tour.webp",
+    "priceFromEUR": 50,
+    "title": {"tr": "Yeşil Tur – Güney Kapadokya", "en": "Green Tour – Southern Cappadocia", "ru": "Зелёный тур – Южная Каппадокия"},
+    "summary": {
+      "tr": "Vadilerde yürüyün, yeraltı şehirlerini keşfedin; tarih, doğa ve macera sevenler için Güney Kapadokya'nın saklı hazineleri.",
+      "en": "Walk through beautiful valleys and explore underground cities: Southern Cappadocia's hidden treasures for lovers of history and nature.",
+      "ru": "Прогулка по живописным долинам и подземные города: скрытые сокровища Южной Каппадокии для любителей истории и природы."
+    },
+    "highlights": {
+      "tr": ["Derinkuyu Yeraltı Şehri", "Ihlara Vadisi yürüyüşü", "Belisırma Köyü", "Melendiz Çayı kenarında öğle yemeği", "Selime Manastırı", "Güvercinlik Vadisi panoraması"],
+      "en": ["Derinkuyu Underground City", "Ihlara Valley walk", "Belisırma Village", "Lunch by the Melendiz River", "Selime Monastery", "Pigeon Valley panorama"],
+      "ru": ["Подземный город Деринкую", "Прогулка по долине Ыхлара", "Деревня Белисырма", "Обед у реки Мелендиз", "Монастырь Селиме", "Панорама Голубиной долины"]
+    },
+    "included": {
+      "tr": ["Otelden alış ve otele bırakış", "Profesyonel İngilizce rehber", "Klimalı ulaşım", "Öğle yemeği", "Müze giriş ücretleri (rezervasyonda belirtildiği şekilde)"],
+      "en": ["Hotel pick-up and drop-off", "Professional English-speaking guide", "Air-conditioned transport", "Lunch", "Museum entrance fees (as specified in the booking)"],
+      "ru": ["Трансфер из отеля и обратно", "Профессиональный англоговорящий гид", "Транспорт с кондиционером", "Обед", "Входные билеты в музеи (как указано в бронировании)"]
+    },
+    "availability": {"tr": "Her gün", "en": "Daily", "ru": "Ежедневно"}
+  },
+  {
+    "id": "exp-mix-tour",
+    "slug": "mix-tour-the-best-of-cappadocia",
+    "category": "day_tour",
+    "status": "bookable",
+    "featured": true,
+    "destination": "Cappadocia",
+    "route": ["Göreme", "Uçhisar", "Paşabağ", "Avanos", "Derinkuyu"],
+    "durationDays": 1,
+    "durationText": {"tr": "6–7 saat", "en": "6–7 hours", "ru": "6–7 часов"},
+    "image": "/images/tours/mix-tour.webp",
+    "priceFromEUR": 63,
+    "title": {"tr": "Karma Tur – Kapadokya'nın En İyileri", "en": "Mix Tour – The Best of Cappadocia", "ru": "Микс-тур – лучшее в Каппадокии"},
+    "summary": {
+      "tr": "Kırmızı mı Yeşil mi karar veremediniz mi? Peri bacaları, tarihi noktalar ve yeraltı harikaları tek bir günde.",
+      "en": "Can't decide between the Red and Green Tours? Fairy chimneys, historic landmarks and underground wonders in one day.",
+      "ru": "Не можете выбрать между Красным и Зелёным туром? «Сказочные дымоходы», исторические места и подземные чудеса за один день."
+    },
+    "highlights": {
+      "tr": ["Göreme panoraması", "Uçhisar Kalesi seyir noktası", "Paşabağ peri bacaları", "Avanos çömlek atölyesi", "Yeraltı şehri (Derinkuyu veya Kaymaklı)", "Manzaralı vadi molaları"],
+      "en": ["Göreme panorama", "Uçhisar Castle viewpoint", "Paşabağ fairy chimneys", "Avanos pottery workshop", "Underground city (Derinkuyu or Kaymaklı)", "Scenic valley stops"],
+      "ru": ["Панорама Гёреме", "Смотровая площадка крепости Учхисар", "«Сказочные дымоходы» Пашабага", "Гончарная мастерская в Аваносе", "Подземный город (Деринкую или Каймаклы)", "Остановки в живописных долинах"]
+    },
+    "included": {
+      "tr": ["Otelden alış ve otele bırakış", "Profesyonel İngilizce rehber", "Klimalı ulaşım", "Öğle yemeği", "Giriş ücretleri (rezervasyonda belirtildiği şekilde)"],
+      "en": ["Hotel pick-up and drop-off", "Professional English-speaking guide", "Air-conditioned transport", "Lunch", "Entrance fees (as specified in the booking)"],
+      "ru": ["Трансфер из отеля и обратно", "Профессиональный англоговорящий гид", "Транспорт с кондиционером", "Обед", "Входные билеты (как указано в бронировании)"]
+    },
+    "availability": {"tr": "Her gün", "en": "Daily", "ru": "Ежедневно"}
+  },
+  {
+    "id": "exp-turkish-bath",
+    "slug": "traditional-turkish-bath-experience",
+    "category": "activity",
+    "status": "bookable",
+    "featured": false,
+    "destination": "Cappadocia",
+    "route": ["Cappadocia"],
+    "durationDays": 1,
+    "durationText": null,
+    "image": "/images/tours/turkish-bath.webp",
+    "priceFromEUR": 28,
+    "title": {"tr": "Geleneksel Türk Hamamı Deneyimi", "en": "Traditional Turkish Bath Experience", "ru": "Традиционный турецкий хаммам"},
+    "summary": {
+      "tr": "Vadileri gezdikten sonra sıcak mermer, kese ve köpük masajıyla yüzyıllık hamam geleneğinde dinlenin.",
+      "en": "Unwind after exploring the valleys with a centuries-old hammam ritual: warm marble, kese scrub and foam wash.",
+      "ru": "Отдохните после прогулок по долинам: многовековой ритуал хаммама — тёплый мрамор, пилинг кесе и пенный массаж."
+    },
+    "highlights": {
+      "tr": ["Geleneksel Türk hamamı ritüeli", "Sıcak mermer ortamda dinlenme", "Pakete dahilse geleneksel kese", "Geleneksel köpük yıkama", "İsteğe bağlı masaj seçenekleri (mevcutsa)"],
+      "en": ["Traditional Turkish hammam ritual", "Relax in a warm marble setting", "Traditional kese scrub, if included in your package", "Traditional foam wash", "Optional massage treatments where available"],
+      "ru": ["Традиционный ритуал турецкого хаммама", "Отдых в тёплом мраморном зале", "Традиционный пилинг кесе (если входит в пакет)", "Традиционное пенное омовение", "Дополнительный массаж (при наличии)"]
+    },
+    "included": {"tr": [], "en": [], "ru": []},
+    "availability": {"tr": "Her gün", "en": "Daily", "ru": "Ежедневно"}
+  },
+  {
+    "id": "exp-pottery",
+    "slug": "cappadocia-pottery-making-experience",
+    "category": "activity",
+    "status": "bookable",
+    "featured": false,
+    "destination": "Cappadocia",
+    "route": ["Avanos"],
+    "durationDays": 1,
+    "durationText": null,
+    "image": "/images/tours/pottery.webp",
+    "priceFromEUR": 23,
+    "title": {"tr": "Avanos Çömlek Yapma Deneyimi", "en": "Cappadocia Pottery Making Experience", "ru": "Мастер-класс по гончарному делу в Каппадокии"},
+    "summary": {
+      "tr": "Kızılırmak kıyısındaki Avanos'ta usta zanaatkârlarla çömlek çarkını deneyin ve kendi eserinizi şekillendirin.",
+      "en": "Try the potter's wheel with local artisans in Avanos, on the Kızılırmak River, and shape your own creation.",
+      "ru": "Попробуйте гончарный круг вместе с мастерами Аваноса на реке Кызылырмак и создайте своё изделие."
+    },
+    "highlights": {
+      "tr": ["Avanos'ta yerel zanaatkârlarla atölye", "Bölgenin çömlek tarihi", "Çömlek çarkı gösterisi", "Eğitmen eşliğinde kendi eserinizi şekillendirme"],
+      "en": ["Workshop with local artisans in Avanos", "The region's pottery history", "Pottery wheel demonstration", "Shape your own piece with an instructor"],
+      "ru": ["Мастерская с местными ремесленниками в Аваносе", "История гончарного ремесла региона", "Демонстрация работы на гончарном круге", "Создайте своё изделие с инструктором"]
+    },
+    "included": {"tr": [], "en": [], "ru": []},
+    "availability": {"tr": "Her gün", "en": "Daily", "ru": "Ежедневно"}
+  },
+  {
+    "id": "exp-jeep-safari",
+    "slug": "cappadocia-jeep-safari",
+    "category": "activity",
+    "status": "bookable",
+    "featured": false,
+    "destination": "Cappadocia",
+    "route": ["Cappadocia"],
+    "durationDays": 1,
+    "durationText": null,
+    "image": "/images/tours/jeep-safari.webp",
+    "priceFromEUR": null,
+    "title": {"tr": "Kapadokya Jeep Safari", "en": "Cappadocia Jeep Safari", "ru": "Джип-сафари по Каппадокии"},
+    "summary": {
+      "tr": "4×4 araçla saklı seyir noktalarını ve vadileri keşfedin; gündüz ya da gün batımında farklı bir Kapadokya.",
+      "en": "Discover hidden viewpoints and valleys by 4×4 — a different side of Cappadocia by day or at sunset.",
+      "ru": "Откройте скрытые смотровые площадки и долины на внедорожнике 4×4 — днём или на закате."
+    },
+    "highlights": {
+      "tr": ["Rehberli 4×4 macerası", "Vadi ve peri bacası panoramaları", "Fotoğraf molaları", "Gün batımı seçeneği (rotaya göre)"],
+      "en": ["Guided 4×4 adventure", "Panoramic views of valleys and fairy chimneys", "Photo stops", "Sunset option depending on the route"],
+      "ru": ["Приключение на 4×4 с гидом", "Панорамы долин и «сказочных дымоходов»", "Остановки для фото", "Вариант на закате (в зависимости от маршрута)"]
+    },
+    "included": {"tr": [], "en": [], "ru": []},
+    "availability": {"tr": "Her gün", "en": "Daily", "ru": "Ежедневно"}
+  },
+  {
+    "id": "exp-atv-safari",
+    "slug": "cappadocia-atv-quad-safari",
+    "category": "activity",
+    "status": "bookable",
+    "featured": false,
+    "destination": "Cappadocia",
+    "route": ["Cappadocia"],
+    "durationDays": 1,
+    "durationText": null,
+    "image": "/images/tours/atv-safari.webp",
+    "priceFromEUR": null,
+    "title": {"tr": "Kapadokya ATV Safari", "en": "Cappadocia ATV Quad Safari", "ru": "Сафари на квадроциклах в Каппадокии"},
+    "summary": {
+      "tr": "Rehber eşliğinde arazi rotalarında ATV ile vadileri ve kaya oluşumlarını yakından görün; gün batımı turu seçeneğiyle.",
+      "en": "Ride guided off-road routes by ATV for a close look at valleys and rock formations, with a sunset option.",
+      "ru": "Поездка на квадроцикле с гидом по бездорожью к долинам и скалам, есть вариант на закате."
+    },
+    "highlights": {
+      "tr": ["Rehberli ATV macerası", "Vadi ve kaya oluşumu manzaraları", "Gün batımı turu (mevcutsa)", "Güvenlik bilgilendirmesi ve ekipman"],
+      "en": ["Guided quad-bike adventure", "Valley and rock formation views", "Sunset rides where available", "Safety briefing and equipment"],
+      "ru": ["Приключение на квадроцикле с гидом", "Виды долин и скальных образований", "Поездки на закате (при наличии)", "Инструктаж по безопасности и снаряжение"]
+    },
+    "included": {"tr": [], "en": [], "ru": []},
+    "availability": {"tr": "Her gün", "en": "Daily", "ru": "Ежедневно"}
+  },
+  {
+    "id": "exp-turkish-night",
+    "slug": "cappadocia-turkish-night-show",
+    "category": "activity",
+    "status": "bookable",
+    "featured": false,
+    "destination": "Cappadocia",
+    "route": ["Cappadocia"],
+    "durationDays": 1,
+    "durationText": null,
+    "image": "/images/tours/turkish-night.webp",
+    "priceFromEUR": 45,
+    "title": {"tr": "Kapadokya Türk Gecesi", "en": "Cappadocia Turkish Night Show", "ru": "Турецкая ночь в Каппадокии"},
+    "summary": {
+      "tr": "Mağara atmosferli bir mekânda halk dansları, canlı müzik ve Türk misafirperverliğiyle dolu bir akşam.",
+      "en": "An evening of folk dances, live music and Turkish hospitality, often in a cave-style venue.",
+      "ru": "Вечер народных танцев, живой музыки и турецкого гостеприимства — часто в атмосферном пещерном зале."
+    },
+    "highlights": {
+      "tr": ["Geleneksel Türk halk dansları", "Canlı müzik ve kültürel gösteriler", "Pakete göre akşam yemeği ve içecekler", "Mağara tarzı mekân"],
+      "en": ["Traditional Turkish folk dances", "Live music and cultural performances", "Dinner and drinks depending on the package", "Cave-style venue"],
+      "ru": ["Традиционные турецкие народные танцы", "Живая музыка и культурная программа", "Ужин и напитки в зависимости от пакета", "Зал в пещерном стиле"]
+    },
+    "included": {"tr": [], "en": [], "ru": []},
+    "availability": {"tr": "Her gün", "en": "Daily", "ru": "Ежедневно"}
+  },
+  {
+    "id": "exp-horse-riding",
+    "slug": "horse-riding-tour",
+    "category": "activity",
+    "status": "bookable",
+    "featured": false,
+    "destination": "Cappadocia",
+    "route": ["Cappadocia"],
+    "durationDays": 1,
+    "durationText": null,
+    "image": "/images/tours/horse-riding.webp",
+    "priceFromEUR": 35,
+    "title": {"tr": "Kapadokya At Turu", "en": "Horse Riding Tour", "ru": "Конная прогулка по Каппадокии"},
+    "summary": {
+      "tr": "'Güzel atlar diyarı' Kapadokya'nın vadilerini at sırtında, sakin bir tempoyla keşfedin; gün batımı seçeneğiyle.",
+      "en": "Explore the valleys of Cappadocia, the 'land of beautiful horses', on horseback at a relaxed pace — sunset rides available.",
+      "ru": "Исследуйте долины Каппадокии — «страны прекрасных лошадей» — верхом, в спокойном темпе; есть прогулки на закате."
+    },
+    "highlights": {
+      "tr": ["Rehberli at turu", "Peri bacaları ve vadi manzaraları", "Gün batımı turu seçeneği", "Bazı turlar için deneyim gerekmez (operatör kurallarına göre)"],
+      "en": ["Guided horseback ride", "Fairy chimney and valley views", "Sunset ride option", "No experience needed on some beginner rides (operator rules apply)"],
+      "ru": ["Конная прогулка с гидом", "Виды «сказочных дымоходов» и долин", "Вариант прогулки на закате", "На некоторых маршрутах опыт не нужен (по правилам оператора)"]
+    },
+    "included": {"tr": [], "en": [], "ru": []},
+    "availability": {"tr": "Her gün", "en": "Daily", "ru": "Ежедневно"}
+  }
+]

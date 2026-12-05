@@ -15,6 +15,7 @@
     "smoke": "node tools/smoke.mjs"
   },
   "dependencies": {
+    "@fontsource/poppins": "^5.3.0",
     "@vinext/cloudflare": "latest",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
